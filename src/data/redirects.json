@@ -1,0 +1,1350 @@
+[
+  {
+    "source": "/landing",
+    "destination": "/"
+  },
+  {
+    "source": "/sitemap",
+    "destination": "/site-map"
+  },
+  {
+    "source": "/expense-insights",
+    "destination": "/insights/live-role-dashboard"
+  },
+  {
+    "source": "/scheduled-reports",
+    "destination": "/insights/scheduled-email-reports"
+  },
+  {
+    "source": "/external-data",
+    "destination": "/integrations/external-expense-webhook"
+  },
+  {
+    "source": "/about/multi-company-vision",
+    "destination": "/about-us/multi-company-architecture"
+  },
+  {
+    "source": "/about/india-and-uae-focus",
+    "destination": "/about-us/india-and-uae-native-support"
+  },
+  {
+    "source": "/about/platform-edition",
+    "destination": "/about-us/december-2026-edition-overview"
+  },
+  {
+    "source": "/whats-included",
+    "destination": "/about-us/whats-included-in-finzola"
+  },
+  {
+    "source": "/onboarding",
+    "destination": "/about-us/organization-onboarding-overview"
+  },
+  {
+    "source": "/register",
+    "destination": "/register-organization"
+  },
+  {
+    "source": "/contact/organization-onboarding",
+    "destination": "/contact/organization-onboarding-support"
+  },
+  {
+    "source": "/contact/enterprise-inquiries",
+    "destination": "/contact/multi-entity-enterprise-inquiries"
+  },
+  {
+    "source": "/platform/workspace-context-switcher",
+    "destination": "/platform/workspace-switcher"
+  },
+  {
+    "source": "/platform/new-expense-capture",
+    "destination": "/platform/new-expense-and-ai-capture"
+  },
+  {
+    "source": "/platform/finance-payment-queue",
+    "destination": "/platform/finance-and-payment-queue"
+  },
+  {
+    "source": "/platform/vendor-master-directory",
+    "destination": "/platform/vendor-master-workspace"
+  },
+  {
+    "source": "/platform/user-management-console",
+    "destination": "/platform/user-and-spend-limit-management"
+  },
+  {
+    "source": "/platform/expense-insights-area",
+    "destination": "/platform/expense-insights-workspace"
+  },
+  {
+    "source": "/platform/payment-calendar-view",
+    "destination": "/platform/payment-calendar"
+  },
+  {
+    "source": "/platform/scheduled-email-reports",
+    "destination": "/platform/scheduled-reports-workspace"
+  },
+  {
+    "source": "/platform/activity-logs-viewer",
+    "destination": "/platform/company-and-platform-activity-logs"
+  },
+  {
+    "source": "/platform/external-data-webhooks",
+    "destination": "/platform/external-data-and-webhooks"
+  },
+  {
+    "source": "/platform/installable-pwa-experience",
+    "destination": "/platform/installable-pwa-and-multi-device-experience"
+  },
+  {
+    "source": "/roles/deep-email-context-links",
+    "destination": "/roles/email-deep-links-into-role-and-company"
+  },
+  {
+    "source": "/roles/changing-login-emails-safely",
+    "destination": "/roles/controlled-login-email-governance"
+  },
+  {
+    "source": "/roles/auto-approval-role-interaction",
+    "destination": "/roles/how-roles-and-spend-limits-route-auto-approvals"
+  },
+  {
+    "source": "/capture/scanned-rotated-invoices",
+    "destination": "/capture/scanned-and-rotated-invoice-handling"
+  },
+  {
+    "source": "/capture/amount-in-words-crosscheck",
+    "destination": "/capture/amount-in-words-cross-check"
+  },
+  {
+    "source": "/capture/vendor-invoice-autofill",
+    "destination": "/capture/vendor-and-invoice-metadata-auto-fill"
+  },
+  {
+    "source": "/capture/tds-section-rate-entry",
+    "destination": "/capture/selecting-tds-section-and-rate-at-entry"
+  },
+  {
+    "source": "/capture/tds-net-payable-calculation",
+    "destination": "/capture/automatic-tds-and-net-payable-math"
+  },
+  {
+    "source": "/capture/gst-carry-through",
+    "destination": "/capture/carrying-gst-details-through-workflow"
+  },
+  {
+    "source": "/capture/duplicate-invoice-detection",
+    "destination": "/capture/duplicate-invoice-checks"
+  },
+  {
+    "source": "/capture/rejected-expense-resubmission",
+    "destination": "/capture/resubmitting-rejected-expenses-cleanly"
+  },
+  {
+    "source": "/capture/invoice-age-limit-rules",
+    "destination": "/capture/invoice-age-limits"
+  },
+  {
+    "source": "/capture/mandatory-field-validation",
+    "destination": "/capture/required-field-validation-before-review"
+  },
+  {
+    "source": "/capture/registered-vendor-selection",
+    "destination": "/capture/selecting-registered-vendors"
+  },
+  {
+    "source": "/capture/custom-upi-payees",
+    "destination": "/capture/custom-payees-with-upi"
+  },
+  {
+    "source": "/capture/payment-pool-selection",
+    "destination": "/capture/choosing-petty-cash-vs-vendor-payment-pool"
+  },
+  {
+    "source": "/capture/self-approver-prevention",
+    "destination": "/capture/picking-an-approver-never-yourself"
+  },
+  {
+    "source": "/capture/auto-approved-direct-routing",
+    "destination": "/capture/auto-approved-direct-to-finance-routing"
+  },
+  {
+    "source": "/capture/supported-invoice-formats",
+    "destination": "/capture/supported-invoice-file-formats"
+  },
+  {
+    "source": "/capture/expense-categories-taxonomy",
+    "destination": "/capture/expense-categories-list"
+  },
+  {
+    "source": "/capture/marking-expenses-urgent",
+    "destination": "/capture/marking-expenses-urgent-and-setting-reminders"
+  },
+  {
+    "source": "/capture/mobile-pwa-invoice-uploads",
+    "destination": "/capture/mobile-and-pwa-invoice-capture"
+  },
+  {
+    "source": "/approvals/single-screen-approval-view",
+    "destination": "/approvals/single-screen-approval"
+  },
+  {
+    "source": "/approvals/gross-tds-net-review",
+    "destination": "/approvals/gross-tds-and-net-payable-breakdown-review"
+  },
+  {
+    "source": "/approvals/reviewing-invoice-line-items",
+    "destination": "/approvals/reviewing-attached-invoices-and-line-items"
+  },
+  {
+    "source": "/approvals/inspecting-approval-history",
+    "destination": "/approvals/inspecting-payee-and-full-approval-history"
+  },
+  {
+    "source": "/approvals/assigning-finance-user",
+    "destination": "/approvals/assigning-the-finance-user-on-approval"
+  },
+  {
+    "source": "/approvals/mandatory-rejection-reasons",
+    "destination": "/approvals/required-rejection-reasons"
+  },
+  {
+    "source": "/approvals/pending-and-history-tabs",
+    "destination": "/approvals/pending-and-history-approval-tabs"
+  },
+  {
+    "source": "/approvals/approval-search-filters",
+    "destination": "/approvals/approval-search-and-filters"
+  },
+  {
+    "source": "/approvals/approver-vs-org-admin-scope",
+    "destination": "/approvals/approver-vs-org-admin-queue-scope"
+  },
+  {
+    "source": "/approvals/auto-approval-fund-balance-check",
+    "destination": "/approvals/auto-approval-and-fund-balance-verification"
+  },
+  {
+    "source": "/approvals/manual-edits-auto-approval-policy",
+    "destination": "/approvals/manual-edits-policy"
+  },
+  {
+    "source": "/approvals/org-admin-approval-policy",
+    "destination": "/approvals/org-admin-approval-toggle"
+  },
+  {
+    "source": "/approvals/adding-vendors-during-approval",
+    "destination": "/approvals/adding-new-vendors-during-approval"
+  },
+  {
+    "source": "/approvals/urgency-reminders-in-approvals",
+    "destination": "/approvals/urgency-and-reminder-signals-in-approvals"
+  },
+  {
+    "source": "/approvals/rejection-email-loop",
+    "destination": "/approvals/rejection-notification-and-correction-loop"
+  },
+  {
+    "source": "/approvals/database-level-approval-checks",
+    "destination": "/approvals/database-level-approval-verification"
+  },
+  {
+    "source": "/payments/finance-queue-search",
+    "destination": "/payments/search-by-invoice-vendor-or-tds"
+  },
+  {
+    "source": "/payments/recording-transaction-reference",
+    "destination": "/payments/recording-transaction-references"
+  },
+  {
+    "source": "/payments/back-dated-payments",
+    "destination": "/payments/payment-date-and-back-dated-payments"
+  },
+  {
+    "source": "/payments/rejecting-before-payment",
+    "destination": "/payments/rejecting-approved-expenses-before-payment"
+  },
+  {
+    "source": "/payments/urgent-expense-highlighting",
+    "destination": "/payments/urgent-expense-highlighting-in-queue"
+  },
+  {
+    "source": "/payments/petty-cash-monthly-limit",
+    "destination": "/payments/petty-cash-monthly-pool"
+  },
+  {
+    "source": "/payments/vendor-payments-company-limit",
+    "destination": "/payments/vendor-payments-pool"
+  },
+  {
+    "source": "/payments/database-fund-balance-checks",
+    "destination": "/payments/database-fund-verification"
+  },
+  {
+    "source": "/payments/one-off-upi-payments",
+    "destination": "/payments/settling-one-off-custom-upi-payments"
+  },
+  {
+    "source": "/payments/india-bank-transfers",
+    "destination": "/payments/india-bank-transfers-account-and-ifsc"
+  },
+  {
+    "source": "/payments/uae-iban-swift-transfers",
+    "destination": "/payments/uae-iban-and-swift-bic-transfers"
+  },
+  {
+    "source": "/payments/multi-currency-support",
+    "destination": "/payments/multi-currency-company-support"
+  },
+  {
+    "source": "/payments/proof-for-vendors",
+    "destination": "/payments/payment-proof-emails-for-vendors"
+  },
+  {
+    "source": "/payments/monthly-petty-cash-controls",
+    "destination": "/payments/monthly-petty-cash-cycles-and-discipline"
+  },
+  {
+    "source": "/payments/handling-urgent-custom-payouts",
+    "destination": "/payments/managing-urgent-and-custom-payee-settlements"
+  },
+  {
+    "source": "/payments/end-of-period-reconciliation",
+    "destination": "/payments/end-of-period-payment-and-tds-reconciliation"
+  },
+  {
+    "source": "/payments/tracking-vendor-payment-status",
+    "destination": "/payments/tracking-vendor-payment-status-end-to-end"
+  },
+  {
+    "source": "/payments/tds-challan-workflow-link",
+    "destination": "/payments/connecting-vendor-payouts-to-government-tds-deposits"
+  },
+  {
+    "source": "/tax/tds-workflow-overview",
+    "destination": "/tax/indian-tds-workflow-overview"
+  },
+  {
+    "source": "/tax/tds-challan-deposit-tracking",
+    "destination": "/tax/tds-challan-and-deposits"
+  },
+  {
+    "source": "/tax/outstanding-vs-deposited-tds",
+    "destination": "/tax/separating-outstanding-vs-deposited-tds"
+  },
+  {
+    "source": "/tax/tds-filing-preparation",
+    "destination": "/tax/preparing-tds-data-for-quarterly-filing"
+  },
+  {
+    "source": "/tax/section-194j-professional-fees",
+    "destination": "/tax/section-194j-professional"
+  },
+  {
+    "source": "/tax/section-194i-rent",
+    "destination": "/tax/section-194i-rent-payments"
+  },
+  {
+    "source": "/tax/section-194h-commission-brokerage",
+    "destination": "/tax/section-194h-commission-and-brokerage"
+  },
+  {
+    "source": "/tax/section-194a-interest",
+    "destination": "/tax/section-194a-interest-other-than-securities"
+  },
+  {
+    "source": "/tax/section-194o-ecommerce",
+    "destination": "/tax/section-194o-e-commerce-transactions"
+  },
+  {
+    "source": "/tax/section-195-non-residents",
+    "destination": "/tax/section-195-payments-to-non-residents"
+  },
+  {
+    "source": "/tax/section-194ia-property-sale",
+    "destination": "/tax/section-194ia-sale-of-immovable-property"
+  },
+  {
+    "source": "/tax/section-194r-benefits-perquisites",
+    "destination": "/tax/section-194r-benefits-and-perquisites"
+  },
+  {
+    "source": "/tax/section-192-salary",
+    "destination": "/tax/section-192-salary-tds"
+  },
+  {
+    "source": "/tax/section-194-dividend",
+    "destination": "/tax/section-194-tds-on-dividend"
+  },
+  {
+    "source": "/tax/section-194b-winnings",
+    "destination": "/tax/section-194b-lottery-and-prize-winnings"
+  },
+  {
+    "source": "/tax/gstin-lookup-and-verification",
+    "destination": "/tax/gst-number-lookup-and-auto-fetch"
+  },
+  {
+    "source": "/tax/uae-vat-invoice-ocr-details",
+    "destination": "/tax/uae-vat-invoice-capture-and-extraction"
+  },
+  {
+    "source": "/tax/cross-border-india-uae-tax-guide",
+    "destination": "/tax/operating-india-and-uae-tax-workflows-together"
+  },
+  {
+    "source": "/vendors/gstin-auto-fetch",
+    "destination": "/vendors/automatic-gstin-business-fetch"
+  },
+  {
+    "source": "/vendors/india-pan-tan-records",
+    "destination": "/vendors/vendor-pan-and-tan-storage"
+  },
+  {
+    "source": "/vendors/india-bank-ifsc-details",
+    "destination": "/vendors/indian-bank-account-ifsc-and-branch-records"
+  },
+  {
+    "source": "/vendors/india-upi-payments",
+    "destination": "/vendors/registered-vendor-upi-id-management"
+  },
+  {
+    "source": "/vendors/uae-trn-management",
+    "destination": "/vendors/uae-trn-tax-registration-number-tracking"
+  },
+  {
+    "source": "/vendors/uae-iban-swift-banking",
+    "destination": "/vendors/uae-iban-swift-bic-and-account-holder-records"
+  },
+  {
+    "source": "/vendors/creating-vendors-from-invoices",
+    "destination": "/vendors/creating-vendors-from-real-invoices"
+  },
+  {
+    "source": "/vendors/vendor-status-and-contacts",
+    "destination": "/vendors/vendor-billing-address-contacts-and-active-status"
+  },
+  {
+    "source": "/vendors/custom-payees-vs-vendors",
+    "destination": "/vendors/custom-one-off-payees-vs-registered-vendors"
+  },
+  {
+    "source": "/vendors/vendor-onboarding-checklist",
+    "destination": "/vendors/india-and-uae-vendor-onboarding-checklist"
+  },
+  {
+    "source": "/vendors/preventing-wrong-account-payouts",
+    "destination": "/vendors/preventing-payouts-to-wrong-bank-accounts"
+  },
+  {
+    "source": "/vendors/grouping-spend-by-vendor",
+    "destination": "/vendors/grouping-spend-accurately-by-vendor"
+  },
+  {
+    "source": "/vendors/vendor-contact-directory",
+    "destination": "/vendors/vendor-contact-person-email-and-phone"
+  },
+  {
+    "source": "/insights/date-range-spend-filtering",
+    "destination": "/insights/custom-date-range-spend-filtering"
+  },
+  {
+    "source": "/insights/staff-pending-requests",
+    "destination": "/insights/staff-pending-requests-view"
+  },
+  {
+    "source": "/insights/overdue-and-unplanned-flags",
+    "destination": "/insights/flagging-overdue-and-unplanned-expenses"
+  },
+  {
+    "source": "/insights/whole-company-super-admin-exports",
+    "destination": "/insights/whole-company-super-exports"
+  },
+  {
+    "source": "/insights/dedicated-tds-export-sheet",
+    "destination": "/insights/dedicated-tds-excel-worksheet"
+  },
+  {
+    "source": "/insights/daily-weekly-report-cadences",
+    "destination": "/insights/daily-weekly-and-bi-weekly-report-schedules"
+  },
+  {
+    "source": "/insights/monthly-report-schedules",
+    "destination": "/insights/monthly-report-schedules-1st-15th-last-day-and-custom"
+  },
+  {
+    "source": "/insights/one-time-custom-reports",
+    "destination": "/insights/one-time-custom-section-reports"
+  },
+  {
+    "source": "/insights/status-breakdowns-and-submitters",
+    "destination": "/insights/status-breakdowns-and-top-submitters"
+  },
+  {
+    "source": "/notifications/event-matrix",
+    "destination": "/notifications/role-based-notification-event-matrix"
+  },
+  {
+    "source": "/notifications/approved-auto-approved-alerts",
+    "destination": "/notifications/approved-and-auto-approved-alerts"
+  },
+  {
+    "source": "/notifications/rejection-alerts",
+    "destination": "/notifications/rejection-alerts-with-written-reasons"
+  },
+  {
+    "source": "/notifications/instant-vs-batched-emails",
+    "destination": "/notifications/instant-vs-10-minute-batched-email-settings"
+  },
+  {
+    "source": "/notifications/deep-links-into-company-role",
+    "destination": "/notifications/deep-email-links"
+  },
+  {
+    "source": "/notifications/reminders-and-urgency",
+    "destination": "/notifications/urgency-flags-and-countdown-reminders"
+  },
+  {
+    "source": "/notifications/vendor-payment-proof-emails",
+    "destination": "/notifications/vendor-ready-payment-proof-emails"
+  },
+  {
+    "source": "/notifications/account-welcome-security-emails",
+    "destination": "/notifications/automated-welcome-password-and-account-emails"
+  },
+  {
+    "source": "/notifications/in-app-alerts-center",
+    "destination": "/notifications/instant-in-app-alerts"
+  },
+  {
+    "source": "/notifications/organization-registration-emails",
+    "destination": "/notifications/organization-registration-status-emails"
+  },
+  {
+    "source": "/integrations/data-platform-api-overview",
+    "destination": "/integrations/data-platform-api"
+  },
+  {
+    "source": "/integrations/multi-company-api-scoping",
+    "destination": "/integrations/multi-company-api-key-scoping"
+  },
+  {
+    "source": "/integrations/api-key-hashing-and-revocation",
+    "destination": "/integrations/api-key-hashing-one-time-display-and-instant-revocation"
+  },
+  {
+    "source": "/integrations/expenses-api-endpoint",
+    "destination": "/integrations/expenses-gateway-endpoint"
+  },
+  {
+    "source": "/integrations/vendors-users-orgs-logs-scopes",
+    "destination": "/integrations/vendors-users-organizations-and-logs-api-scopes"
+  },
+  {
+    "source": "/integrations/connecting-bi-tools-warehouses",
+    "destination": "/integrations/connecting-bi-tools-and-data-warehouses"
+  },
+  {
+    "source": "/integrations/webhook-url-key-generation",
+    "destination": "/integrations/generating-per-company-webhook-url-and-key"
+  },
+  {
+    "source": "/integrations/reviewing-synced-expenses",
+    "destination": "/integrations/reviewing-synced-external-expenses-separately"
+  },
+  {
+    "source": "/integrations/revoking-webhook-connections",
+    "destination": "/integrations/revoking-webhook-connections-anytime"
+  },
+  {
+    "source": "/integrations/super-admin-company-onboarding",
+    "destination": "/integrations/super-admin-onboarding"
+  },
+  {
+    "source": "/integrations/global-defaults-settings",
+    "destination": "/integrations/global-defaults-petty-cash-and-max-invoice-age"
+  },
+  {
+    "source": "/integrations/email-templates-editor",
+    "destination": "/integrations/super-admin-email-templates-editor"
+  },
+  {
+    "source": "/integrations/smtp-and-cloud-storage-config",
+    "destination": "/integrations/smtp-and-cloud-storage"
+  },
+  {
+    "source": "/integrations/exports-and-non-login-stakeholders",
+    "destination": "/integrations/reaching-stakeholders-who-never-log-in"
+  },
+  {
+    "source": "/integrations/super-admin-platform-reports",
+    "destination": "/integrations/super-admin-platform-reports-and-directory"
+  },
+  {
+    "source": "/trust/company-and-platform-logs",
+    "destination": "/trust-and-security/audit-logs-for-logins-and-actions"
+  },
+  {
+    "source": "/trust/secure-api-access",
+    "destination": "/trust-and-security/secure-api-access-architecture"
+  },
+  {
+    "source": "/trust/responsive-multi-device-access",
+    "destination": "/trust-and-security/works-cleanly-on-phones-tablets-and-desktops"
+  },
+  {
+    "source": "/trust/cloud-hosted-architecture",
+    "destination": "/trust-and-security/managed-cloud-hosting"
+  },
+  {
+    "source": "/trust/preventing-unauthorized-approvals",
+    "destination": "/trust-and-security/preventing-unauthorized-approvals-and-payouts"
+  },
+  {
+    "source": "/trust/dual-gate-fund-protection",
+    "destination": "/trust-and-security/dual-gate-fund-pool-protection"
+  },
+  {
+    "source": "/trust/transparent-accuracy-and-scope",
+    "destination": "/trust-and-security/transparent-product-scope-and-verified-capabilities"
+  },
+  {
+    "source": "/trust/continuous-audit-trail",
+    "destination": "/trust-and-security/end-to-end-continuous-audit-trail"
+  },
+  {
+    "source": "/calculators/tds-net-payable-calculator",
+    "destination": "/calculators/tds-and-net-payable-calculator"
+  },
+  {
+    "source": "/calculators/indian-gst-calculator",
+    "destination": "/calculators/indian-gst-breakdown-calculator"
+  },
+  {
+    "source": "/calculators/uae-vat-calculator",
+    "destination": "/calculators/uae-5-vat-calculator"
+  },
+  {
+    "source": "/calculators/section-194i-calculator",
+    "destination": "/calculators/section-194i-rent-tds-calculator"
+  },
+  {
+    "source": "/calculators/section-194q-calculator",
+    "destination": "/calculators/section-194q-0-1-purchase-of-goods-calculator"
+  },
+  {
+    "source": "/calculators/batch-invoice-payable-calculator",
+    "destination": "/calculators/batch-net-payable-calculator"
+  },
+  {
+    "source": "/calculators/invoice-age-overdue-calculator",
+    "destination": "/calculators/invoice-age-and-overdue-calculator"
+  },
+  {
+    "source": "/calculators/currency-equivalent-estimator",
+    "destination": "/calculators/currency-reference-estimator"
+  },
+  {
+    "source": "/use-cases/india-uae-cross-border-operations",
+    "destination": "/use-cases/india-uae-operations"
+  },
+  {
+    "source": "/use-cases/construction-and-contracting",
+    "destination": "/use-cases/construction-and-contracting-194c-194i"
+  },
+  {
+    "source": "/use-cases/professional-services-and-agencies",
+    "destination": "/use-cases/professional-services-and-agencies-194j"
+  },
+  {
+    "source": "/use-cases/ecommerce-and-logistics-operations",
+    "destination": "/use-cases/e-commerce-and-logistics-operations"
+  },
+  {
+    "source": "/use-cases/retail-multi-branch-petty-cash",
+    "destination": "/use-cases/retail-and-multi-branch-petty-cash"
+  },
+  {
+    "source": "/use-cases/manufacturing-and-procurement",
+    "destination": "/use-cases/manufacturing-and-goods-procurement-194q"
+  },
+  {
+    "source": "/use-cases/healthcare-clinics-and-labs",
+    "destination": "/use-cases/multi-location-clinics-and-diagnostic-labs"
+  },
+  {
+    "source": "/use-cases/distribution-and-wholesale",
+    "destination": "/use-cases/distribution-and-wholesale-networks"
+  },
+  {
+    "source": "/use-cases/distributed-finance-and-remote-approvers",
+    "destination": "/use-cases/distributed-finance-and-remote-approver-teams"
+  },
+  {
+    "source": "/guides/submitting-your-first-gst-invoice",
+    "destination": "/guides/submitting-a-gst-invoice"
+  },
+  {
+    "source": "/guides/recording-tds-challan-deposits",
+    "destination": "/guides/recording-tds-challans"
+  },
+  {
+    "source": "/guides/reading-the-payment-calendar",
+    "destination": "/guides/reading-payment-calendar"
+  },
+  {
+    "source": "/guides/scheduling-recurring-excel-reports",
+    "destination": "/guides/scheduling-recurring-email-and-excel-reports"
+  },
+  {
+    "source": "/guides/setting-up-api-keys-and-webhooks",
+    "destination": "/guides/setting-up-data-platform-api-keys-and-webhooks"
+  },
+  {
+    "source": "/glossary/gstin-and-indian-tax-ids",
+    "destination": "/glossary/gstin-goods-and-services-tax-identification-number"
+  },
+  {
+    "source": "/glossary/tds-and-section-codes",
+    "destination": "/glossary/tds-and-section-codes-194c-194j-194i-etc"
+  },
+  {
+    "source": "/glossary/tds-challan-and-deposit",
+    "destination": "/glossary/tds-challan-and-deposit-date"
+  },
+  {
+    "source": "/glossary/upi-and-custom-payees",
+    "destination": "/glossary/upi-id-and-custom-one-off-payees"
+  },
+  {
+    "source": "/glossary/petty-cash-vs-vendor-pool",
+    "destination": "/glossary/petty-cash-vs-vendor-payments-pool"
+  },
+  {
+    "source": "/faq/capture-and-ai-reading",
+    "destination": "/faq/faq-expense-capture-and-ai-invoice-reading"
+  },
+  {
+    "source": "/faq/approvals-and-spend-limits",
+    "destination": "/faq/faq-approvals-auto-approval-and-spend-limits"
+  },
+  {
+    "source": "/faq/finance-tds-and-fund-pools",
+    "destination": "/faq/faq-finance-queue-tds-challans-and-fund-pools"
+  },
+  {
+    "source": "/faq/multi-company-and-api",
+    "destination": "/faq/faq-multi-company-workspaces-digests-and-apis"
+  },
+  {
+    "source": "/legal/security",
+    "destination": "/legal/data-isolation-policy"
+  },
+  {
+    "source": "/legal/pwa-notice",
+    "destination": "/legal/pwa-and-storage-notice"
+  },
+  {
+    "source": "/about/mission-vision",
+    "destination": "/about-us/mission-and-vision"
+  },
+  {
+    "source": "/insights-articles",
+    "destination": "/resources/expert-perspectives"
+  },
+  {
+    "source": "/support/faq",
+    "destination": "/support/support-faq"
+  },
+  {
+    "source": "/deals/startup-small-business",
+    "destination": "/deals/startup-and-small-business"
+  },
+  {
+    "source": "/about/our-values",
+    "destination": "/about-us/values"
+  },
+  {
+    "source": "/about/our-team",
+    "destination": "/about-us/team"
+  },
+  {
+    "source": "/about/our-locations",
+    "destination": "/about-us/locations"
+  },
+  {
+    "source": "/about/awards-and-recognition",
+    "destination": "/about-us/awards"
+  },
+  {
+    "source": "/research-reports",
+    "destination": "/resources/reports"
+  },
+  {
+    "source": "/vendors/vendor-requirements",
+    "destination": "/vendors/requirements"
+  },
+  {
+    "source": "/vendors/vendor-policies",
+    "destination": "/vendors/policies"
+  },
+  {
+    "source": "/affiliates/join-as-an-affiliate",
+    "destination": "/affiliates/join"
+  },
+  {
+    "source": "/affiliates/affiliate-terms",
+    "destination": "/affiliates/terms"
+  },
+  {
+    "source": "/company-news",
+    "destination": "/corporate/news"
+  },
+  {
+    "source": "/media-and-press",
+    "destination": "/corporate/media"
+  },
+  {
+    "source": "/investor-relations",
+    "destination": "/corporate/investors"
+  },
+  {
+    "source": "/corporate-social-responsibility",
+    "destination": "/corporate/csr"
+  },
+  {
+    "source": "/corporate-governance",
+    "destination": "/corporate/governance"
+  },
+  {
+    "source": "/trust/security-practices",
+    "destination": "/trust-and-security/security"
+  },
+  {
+    "source": "/trust/privacy-practices",
+    "destination": "/trust-and-security/privacy"
+  },
+  {
+    "source": "/speak-up/anonymous-reporting",
+    "destination": "/speak-up/anonymous-report"
+  },
+  {
+    "source": "/speak-up/ethics-concerns",
+    "destination": "/speak-up/ethics"
+  },
+  {
+    "source": "/speak-up/workplace-concerns",
+    "destination": "/speak-up/workplace"
+  },
+  {
+    "source": "/speak-up/whistleblower-information",
+    "destination": "/speak-up/whistleblower"
+  },
+  {
+    "source": "/support/contact-support",
+    "destination": "/support/contact"
+  },
+  {
+    "source": "/contact/contact-sales",
+    "destination": "/contact/sales"
+  },
+  {
+    "source": "/contact/media-contact",
+    "destination": "/contact/media"
+  },
+  {
+    "source": "/contact/partnership-enquiries",
+    "destination": "/contact/partners"
+  },
+  {
+    "source": "/contact/office-contacts",
+    "destination": "/contact/locations"
+  },
+  {
+    "source": "/legal/terms-of-service",
+    "destination": "/legal/terms"
+  },
+  {
+    "source": "/legal/privacy-policy",
+    "destination": "/legal/privacy"
+  },
+  {
+    "source": "/legal/cookie-information",
+    "destination": "/legal/cookies"
+  },
+  {
+    "source": "/legal/legal-notices",
+    "destination": "/legal/notices"
+  },
+  {
+    "source": "/legal/software-licences",
+    "destination": "/legal/licenses"
+  },
+  {
+    "source": "/legal/data-processing-agreement",
+    "destination": "/legal/dpa"
+  },
+  {
+    "source": "/ecosystem/account-centre",
+    "destination": "/customer-ecosystem/account"
+  },
+  {
+    "source": "/ecosystem/customer-portal",
+    "destination": "/customer-ecosystem/portal"
+  },
+  {
+    "source": "/ecosystem/billing-centre",
+    "destination": "/customer-ecosystem/billing"
+  },
+  {
+    "source": "/ecosystem/onboarding-centre",
+    "destination": "/customer-ecosystem/onboarding"
+  },
+  {
+    "source": "/ecosystem/reseller-hub",
+    "destination": "/business-ecosystem/resellers"
+  },
+  {
+    "source": "/ecosystem/documentation",
+    "destination": "/technology-ecosystem/docs"
+  },
+  {
+    "source": "/ecosystem/api-overview",
+    "destination": "/technology-ecosystem/api"
+  },
+  {
+    "source": "/ecosystem/service-status",
+    "destination": "/technology-ecosystem/status"
+  },
+  {
+    "source": "/ecosystem/integration-directory",
+    "destination": "/technology-ecosystem/integrations"
+  },
+  {
+    "source": "/ecosystem/trust-portal",
+    "destination": "/corporate-ecosystem/trust-centre"
+  },
+  {
+    "source": "/ecosystem/media-portal",
+    "destination": "/corporate-ecosystem/media-centre"
+  },
+  {
+    "source": "/ecosystem/investor-portal",
+    "destination": "/corporate-ecosystem/investor-centre"
+  },
+  {
+    "source": "/ecosystem/sustainability-portal",
+    "destination": "/corporate-ecosystem/sustainability-hub"
+  },
+  {
+    "source": "/deals/black-friday-offer",
+    "destination": "/deals/black-friday"
+  },
+  {
+    "source": "/deals/cyber-monday-offer",
+    "destination": "/deals/cyber-monday"
+  },
+  {
+    "source": "/deals/11-11-singles-day-offer",
+    "destination": "/deals/11-11-singles-day"
+  },
+  {
+    "source": "/deals/christmas-offer",
+    "destination": "/deals/christmas"
+  },
+  {
+    "source": "/deals/new-year-offer",
+    "destination": "/deals/new-year"
+  },
+  {
+    "source": "/deals/boxing-day-offer",
+    "destination": "/deals/boxing-day"
+  },
+  {
+    "source": "/deals/year-end-offer",
+    "destination": "/deals/year-end-clearance"
+  },
+  {
+    "source": "/deals/easter-offer",
+    "destination": "/deals/easter"
+  },
+  {
+    "source": "/deals/valentines-day-offer",
+    "destination": "/deals/valentines-day"
+  },
+  {
+    "source": "/deals/summer-offer",
+    "destination": "/deals/summer-sale"
+  },
+  {
+    "source": "/deals/back-to-business-offer",
+    "destination": "/deals/back-to-business"
+  },
+  {
+    "source": "/deals/spring-offer",
+    "destination": "/deals/spring-sale"
+  },
+  {
+    "source": "/deals/anniversary-offer",
+    "destination": "/deals/anniversary"
+  },
+  {
+    "source": "/deals/founders-day-offer",
+    "destination": "/deals/founders-day"
+  },
+  {
+    "source": "/deals/flash-offer",
+    "destination": "/deals/flash-sale"
+  },
+  {
+    "source": "/deals/lifetime-access-offer",
+    "destination": "/deals/lifetime-deal"
+  },
+  {
+    "source": "/deals/startup-and-small-business-offer",
+    "destination": "/deals/startup-and-small-business"
+  },
+  {
+    "source": "/deals/productivity-day-offer",
+    "destination": "/deals/world-productivity-day"
+  },
+  {
+    "source": "/deals/halloween-offer",
+    "destination": "/deals/halloween"
+  },
+  {
+    "source": "/deals/invitation-offer",
+    "destination": "/deals/secret-deal"
+  },
+  {
+    "source": "/about",
+    "destination": "/about-us"
+  },
+  {
+    "source": "/how-it-works",
+    "destination": "/about-us/how-it-works"
+  },
+  {
+    "source": "/about/multi-company-architecture",
+    "destination": "/about-us/multi-company-architecture"
+  },
+  {
+    "source": "/about/india-and-uae-native-support",
+    "destination": "/about-us/india-and-uae-native-support"
+  },
+  {
+    "source": "/about/product-principles",
+    "destination": "/about-us/product-principles"
+  },
+  {
+    "source": "/about/december-2026-edition-overview",
+    "destination": "/about-us/december-2026-edition-overview"
+  },
+  {
+    "source": "/whats-included-in-finzola",
+    "destination": "/about-us/whats-included-in-finzola"
+  },
+  {
+    "source": "/organization-onboarding-overview",
+    "destination": "/about-us/organization-onboarding-overview"
+  },
+  {
+    "source": "/trust",
+    "destination": "/trust-and-security"
+  },
+  {
+    "source": "/trust/company-data-isolation",
+    "destination": "/trust-and-security/company-data-isolation"
+  },
+  {
+    "source": "/trust/server-side-business-rules",
+    "destination": "/trust-and-security/server-side-business-rules"
+  },
+  {
+    "source": "/trust/duplicate-invoice-protection",
+    "destination": "/trust-and-security/duplicate-invoice-protection"
+  },
+  {
+    "source": "/trust/accountable-approval-history",
+    "destination": "/trust-and-security/accountable-approval-history"
+  },
+  {
+    "source": "/trust/audit-logs-for-logins-and-actions",
+    "destination": "/trust-and-security/audit-logs-for-logins-and-actions"
+  },
+  {
+    "source": "/trust/otp-and-account-security",
+    "destination": "/trust-and-security/otp-and-account-security"
+  },
+  {
+    "source": "/trust/secure-api-access-architecture",
+    "destination": "/trust-and-security/secure-api-access-architecture"
+  },
+  {
+    "source": "/trust/works-cleanly-on-phones-tablets-and-desktops",
+    "destination": "/trust-and-security/works-cleanly-on-phones-tablets-and-desktops"
+  },
+  {
+    "source": "/trust/installable-pwa-app",
+    "destination": "/trust-and-security/installable-pwa-app"
+  },
+  {
+    "source": "/trust/managed-cloud-hosting",
+    "destination": "/trust-and-security/managed-cloud-hosting"
+  },
+  {
+    "source": "/trust/preventing-unauthorized-approvals-and-payouts",
+    "destination": "/trust-and-security/preventing-unauthorized-approvals-and-payouts"
+  },
+  {
+    "source": "/trust/dual-gate-fund-pool-protection",
+    "destination": "/trust-and-security/dual-gate-fund-pool-protection"
+  },
+  {
+    "source": "/trust/transparent-product-scope-and-verified-capabilities",
+    "destination": "/trust-and-security/transparent-product-scope-and-verified-capabilities"
+  },
+  {
+    "source": "/trust/end-to-end-continuous-audit-trail",
+    "destination": "/trust-and-security/end-to-end-continuous-audit-trail"
+  },
+  {
+    "source": "/about/our-story",
+    "destination": "/about-us/our-story"
+  },
+  {
+    "source": "/about/mission-and-vision",
+    "destination": "/about-us/mission-and-vision"
+  },
+  {
+    "source": "/about/values",
+    "destination": "/about-us/values"
+  },
+  {
+    "source": "/about/leadership",
+    "destination": "/about-us/leadership"
+  },
+  {
+    "source": "/about/team",
+    "destination": "/about-us/team"
+  },
+  {
+    "source": "/about/locations",
+    "destination": "/about-us/locations"
+  },
+  {
+    "source": "/about/awards",
+    "destination": "/about-us/awards"
+  },
+  {
+    "source": "/products",
+    "destination": "/products-and-solutions/products"
+  },
+  {
+    "source": "/services",
+    "destination": "/products-and-solutions/services"
+  },
+  {
+    "source": "/solutions",
+    "destination": "/products-and-solutions/solutions"
+  },
+  {
+    "source": "/industries",
+    "destination": "/products-and-solutions/industries"
+  },
+  {
+    "source": "/case-studies",
+    "destination": "/customers/case-studies"
+  },
+  {
+    "source": "/testimonials",
+    "destination": "/customers/testimonials"
+  },
+  {
+    "source": "/success-stories",
+    "destination": "/customers/success-stories"
+  },
+  {
+    "source": "/blog",
+    "destination": "/resources/blog"
+  },
+  {
+    "source": "/expert-perspectives",
+    "destination": "/resources/expert-perspectives"
+  },
+  {
+    "source": "/reports",
+    "destination": "/resources/reports"
+  },
+  {
+    "source": "/whitepapers",
+    "destination": "/resources/whitepapers"
+  },
+  {
+    "source": "/webinars",
+    "destination": "/resources/webinars"
+  },
+  {
+    "source": "/events",
+    "destination": "/resources/events"
+  },
+  {
+    "source": "/careers",
+    "destination": "/corporate/careers"
+  },
+  {
+    "source": "/news",
+    "destination": "/corporate/news"
+  },
+  {
+    "source": "/media",
+    "destination": "/corporate/media"
+  },
+  {
+    "source": "/investors",
+    "destination": "/corporate/investors"
+  },
+  {
+    "source": "/sustainability",
+    "destination": "/corporate/sustainability"
+  },
+  {
+    "source": "/esg",
+    "destination": "/corporate/esg"
+  },
+  {
+    "source": "/csr",
+    "destination": "/corporate/csr"
+  },
+  {
+    "source": "/governance",
+    "destination": "/corporate/governance"
+  },
+  {
+    "source": "/trust/security",
+    "destination": "/trust-and-security/security"
+  },
+  {
+    "source": "/trust/privacy",
+    "destination": "/trust-and-security/privacy"
+  },
+  {
+    "source": "/trust/compliance",
+    "destination": "/trust-and-security/compliance"
+  },
+  {
+    "source": "/trust/certifications",
+    "destination": "/trust-and-security/certifications"
+  },
+  {
+    "source": "/trust/responsible-disclosure",
+    "destination": "/trust-and-security/responsible-disclosure"
+  },
+  {
+    "source": "/ecosystem/account",
+    "destination": "/customer-ecosystem/account"
+  },
+  {
+    "source": "/ecosystem/portal",
+    "destination": "/customer-ecosystem/portal"
+  },
+  {
+    "source": "/ecosystem/support-desk",
+    "destination": "/customer-ecosystem/support-desk"
+  },
+  {
+    "source": "/ecosystem/community",
+    "destination": "/customer-ecosystem/community"
+  },
+  {
+    "source": "/ecosystem/academy",
+    "destination": "/customer-ecosystem/academy"
+  },
+  {
+    "source": "/ecosystem/billing",
+    "destination": "/customer-ecosystem/billing"
+  },
+  {
+    "source": "/ecosystem/onboarding",
+    "destination": "/customer-ecosystem/onboarding"
+  },
+  {
+    "source": "/ecosystem/feedback-board",
+    "destination": "/customer-ecosystem/feedback-board"
+  },
+  {
+    "source": "/ecosystem/partner-hub",
+    "destination": "/business-ecosystem/partner-hub"
+  },
+  {
+    "source": "/ecosystem/vendor-hub",
+    "destination": "/business-ecosystem/vendor-hub"
+  },
+  {
+    "source": "/ecosystem/affiliate-hub",
+    "destination": "/business-ecosystem/affiliate-hub"
+  },
+  {
+    "source": "/ecosystem/resellers",
+    "destination": "/business-ecosystem/resellers"
+  },
+  {
+    "source": "/ecosystem/marketplace",
+    "destination": "/business-ecosystem/marketplace"
+  },
+  {
+    "source": "/ecosystem/procurement",
+    "destination": "/business-ecosystem/procurement"
+  },
+  {
+    "source": "/ecosystem/developers",
+    "destination": "/technology-ecosystem/developers"
+  },
+  {
+    "source": "/ecosystem/docs",
+    "destination": "/technology-ecosystem/docs"
+  },
+  {
+    "source": "/ecosystem/api",
+    "destination": "/technology-ecosystem/api"
+  },
+  {
+    "source": "/ecosystem/status",
+    "destination": "/technology-ecosystem/status"
+  },
+  {
+    "source": "/ecosystem/integrations",
+    "destination": "/technology-ecosystem/integrations"
+  },
+  {
+    "source": "/ecosystem/sandbox",
+    "destination": "/technology-ecosystem/sandbox"
+  },
+  {
+    "source": "/ecosystem/labs",
+    "destination": "/technology-ecosystem/labs"
+  },
+  {
+    "source": "/ecosystem/changelog",
+    "destination": "/technology-ecosystem/changelog"
+  },
+  {
+    "source": "/ecosystem/careers-portal",
+    "destination": "/corporate-ecosystem/careers-portal"
+  },
+  {
+    "source": "/ecosystem/trust-centre",
+    "destination": "/corporate-ecosystem/trust-centre"
+  },
+  {
+    "source": "/ecosystem/media-centre",
+    "destination": "/corporate-ecosystem/media-centre"
+  },
+  {
+    "source": "/ecosystem/investor-centre",
+    "destination": "/corporate-ecosystem/investor-centre"
+  },
+  {
+    "source": "/ecosystem/sustainability-hub",
+    "destination": "/corporate-ecosystem/sustainability-hub"
+  }
+]

@@ -1,0 +1,2480 @@
+[
+  {
+    "slug": "/",
+    "title": "Finzola Expense Manager",
+    "categoryLabel": "Company",
+    "eyebrow": "Product Overview · Edition December 2026"
+  },
+  {
+    "slug": "/about-us",
+    "title": "About Us",
+    "categoryLabel": "Company",
+    "eyebrow": "01 / Overview"
+  },
+  {
+    "slug": "/about-us/how-it-works",
+    "title": "How It Works",
+    "categoryLabel": "Company",
+    "eyebrow": "End-To-End Lifecycle"
+  },
+  {
+    "slug": "/about-us/multi-company-architecture",
+    "title": "Multi-Company Architecture",
+    "categoryLabel": "Company",
+    "eyebrow": "Organization Strategy"
+  },
+  {
+    "slug": "/about-us/india-and-uae-native-support",
+    "title": "India & UAE Native Support",
+    "categoryLabel": "Company",
+    "eyebrow": "Regional Compliance"
+  },
+  {
+    "slug": "/about-us/product-principles",
+    "title": "Product Principles",
+    "categoryLabel": "Company",
+    "eyebrow": "Design Philosophy"
+  },
+  {
+    "slug": "/about-us/december-2026-edition-overview",
+    "title": "December 2026 Edition Overview",
+    "categoryLabel": "Company",
+    "eyebrow": "Capabilities Release"
+  },
+  {
+    "slug": "/about-us/whats-included-in-finzola",
+    "title": "What's Included In Finzola",
+    "categoryLabel": "Company",
+    "eyebrow": "Complete Capability Checklist"
+  },
+  {
+    "slug": "/about-us/organization-onboarding-overview",
+    "title": "Organization Onboarding Overview",
+    "categoryLabel": "Company",
+    "eyebrow": "Getting Started"
+  },
+  {
+    "slug": "/register-organization",
+    "title": "Register Organization",
+    "categoryLabel": "Company",
+    "eyebrow": "Organization Onboarding"
+  },
+  {
+    "slug": "/contact",
+    "title": "Contact",
+    "categoryLabel": "Company",
+    "eyebrow": "Connect With Finzola"
+  },
+  {
+    "slug": "/contact/organization-onboarding-support",
+    "title": "Organization Onboarding Support",
+    "categoryLabel": "Company",
+    "eyebrow": "Onboarding Desk"
+  },
+  {
+    "slug": "/contact/api-documentation-request",
+    "title": "API Documentation Request",
+    "categoryLabel": "Company",
+    "eyebrow": "Developer Connectivity"
+  },
+  {
+    "slug": "/contact/multi-entity-enterprise-inquiries",
+    "title": "Multi-Entity Enterprise Inquiries",
+    "categoryLabel": "Company",
+    "eyebrow": "Group Finance"
+  },
+  {
+    "slug": "/site-map",
+    "title": "Site Map",
+    "categoryLabel": "Company",
+    "eyebrow": "Full Architecture Index"
+  },
+  {
+    "slug": "/platform",
+    "title": "Platform",
+    "categoryLabel": "Platform",
+    "eyebrow": "Platform Architecture"
+  },
+  {
+    "slug": "/platform/workspace-switcher",
+    "title": "Workspace Switcher",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /select-context"
+  },
+  {
+    "slug": "/platform/role-shaped-dashboard",
+    "title": "Role-Shaped Dashboard",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /dashboard"
+  },
+  {
+    "slug": "/platform/new-expense-and-ai-capture",
+    "title": "New Expense & AI Capture",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /expenses/new"
+  },
+  {
+    "slug": "/platform/expenses-ledger",
+    "title": "Expenses Ledger",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /expenses"
+  },
+  {
+    "slug": "/platform/expense-detail-record",
+    "title": "Expense Detail Record",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /expenses/:id"
+  },
+  {
+    "slug": "/platform/approvals-queue",
+    "title": "Approvals Queue",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /approvals"
+  },
+  {
+    "slug": "/platform/finance-and-payment-queue",
+    "title": "Finance & Payment Queue",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /finance"
+  },
+  {
+    "slug": "/platform/tds-payments-tab",
+    "title": "TDS Payments Tab",
+    "categoryLabel": "Platform",
+    "eyebrow": "Finance Compliance"
+  },
+  {
+    "slug": "/platform/vendor-master-workspace",
+    "title": "Vendor Master Workspace",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /vendors"
+  },
+  {
+    "slug": "/platform/user-and-spend-limit-management",
+    "title": "User & Spend Limit Management",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /users"
+  },
+  {
+    "slug": "/platform/expense-insights-workspace",
+    "title": "Expense Insights Workspace",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /expense-insights"
+  },
+  {
+    "slug": "/platform/payment-calendar",
+    "title": "Payment Calendar",
+    "categoryLabel": "Platform",
+    "eyebrow": "Cash Planning"
+  },
+  {
+    "slug": "/platform/excel-exports-workspace",
+    "title": "Excel Exports Workspace",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /export"
+  },
+  {
+    "slug": "/platform/scheduled-reports-workspace",
+    "title": "Scheduled Reports Workspace",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /scheduled-reports"
+  },
+  {
+    "slug": "/platform/company-and-platform-activity-logs",
+    "title": "Company & Platform Activity Logs",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /logs"
+  },
+  {
+    "slug": "/platform/external-data-and-webhooks",
+    "title": "External Data & Webhooks",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /external-data"
+  },
+  {
+    "slug": "/platform/company-settings-panel",
+    "title": "Company Settings Panel",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /settings"
+  },
+  {
+    "slug": "/platform/super-admin-console",
+    "title": "Super Admin Console",
+    "categoryLabel": "Platform",
+    "eyebrow": "Route: /super-admin/*"
+  },
+  {
+    "slug": "/platform/installable-pwa-and-multi-device-experience",
+    "title": "Installable PWA & Multi-Device Experience",
+    "categoryLabel": "Platform",
+    "eyebrow": "Mobile & Desktop App"
+  },
+  {
+    "slug": "/roles",
+    "title": "Roles",
+    "categoryLabel": "Roles",
+    "eyebrow": "02 / Roles & Workspaces"
+  },
+  {
+    "slug": "/roles/super-admin-role",
+    "title": "Super Admin Role",
+    "categoryLabel": "Roles",
+    "eyebrow": "Platform Governance"
+  },
+  {
+    "slug": "/roles/org-admin-role",
+    "title": "Org Admin Role",
+    "categoryLabel": "Roles",
+    "eyebrow": "Company Administration"
+  },
+  {
+    "slug": "/roles/maker-role",
+    "title": "Maker Role",
+    "categoryLabel": "Roles",
+    "eyebrow": "Expense Submission"
+  },
+  {
+    "slug": "/roles/approver-role",
+    "title": "Approver Role",
+    "categoryLabel": "Roles",
+    "eyebrow": "Spend Review"
+  },
+  {
+    "slug": "/roles/finance-role",
+    "title": "Finance Role",
+    "categoryLabel": "Roles",
+    "eyebrow": "Payment & Tax Settlement"
+  },
+  {
+    "slug": "/roles/one-login-many-companies",
+    "title": "One Login, Many Companies",
+    "categoryLabel": "Roles",
+    "eyebrow": "Unified Authentication"
+  },
+  {
+    "slug": "/roles/instant-workspace-switching",
+    "title": "Instant Workspace Switching",
+    "categoryLabel": "Roles",
+    "eyebrow": "Context Mobility"
+  },
+  {
+    "slug": "/roles/personal-spend-limits",
+    "title": "Personal Spend Limits",
+    "categoryLabel": "Roles",
+    "eyebrow": "Automated Controls"
+  },
+  {
+    "slug": "/roles/email-deep-links-into-role-and-company",
+    "title": "Email Deep Links Into Role & Company",
+    "categoryLabel": "Roles",
+    "eyebrow": "Zero-Friction Routing"
+  },
+  {
+    "slug": "/roles/server-side-permission-enforcement",
+    "title": "Server-Side Permission Enforcement",
+    "categoryLabel": "Roles",
+    "eyebrow": "Access Integrity"
+  },
+  {
+    "slug": "/roles/role-specific-screen-isolation",
+    "title": "Role-Specific Screen Isolation",
+    "categoryLabel": "Roles",
+    "eyebrow": "Clean Workspace UX"
+  },
+  {
+    "slug": "/roles/managing-users-across-companies",
+    "title": "Managing Users Across Companies",
+    "categoryLabel": "Roles",
+    "eyebrow": "Super Admin Control"
+  },
+  {
+    "slug": "/roles/controlled-login-email-governance",
+    "title": "Controlled Login Email Governance",
+    "categoryLabel": "Roles",
+    "eyebrow": "Identity Security"
+  },
+  {
+    "slug": "/roles/how-roles-and-spend-limits-route-auto-approvals",
+    "title": "How Roles & Spend Limits Route Auto-Approvals",
+    "categoryLabel": "Roles",
+    "eyebrow": "Workflow Routing"
+  },
+  {
+    "slug": "/capture",
+    "title": "Capture",
+    "categoryLabel": "Capture",
+    "eyebrow": "03 / Capturing Expenses"
+  },
+  {
+    "slug": "/capture/ai-invoice-reading",
+    "title": "AI Invoice Reading",
+    "categoryLabel": "Capture",
+    "eyebrow": "OCR + AI Extraction"
+  },
+  {
+    "slug": "/capture/indian-gst-invoice-ocr",
+    "title": "Indian GST Invoice OCR",
+    "categoryLabel": "Capture",
+    "eyebrow": "India Capture"
+  },
+  {
+    "slug": "/capture/uae-vat-invoice-ocr",
+    "title": "UAE VAT Invoice OCR",
+    "categoryLabel": "Capture",
+    "eyebrow": "UAE Capture"
+  },
+  {
+    "slug": "/capture/scanned-and-rotated-invoice-handling",
+    "title": "Scanned & Rotated Invoice Handling",
+    "categoryLabel": "Capture",
+    "eyebrow": "Real-World Documents"
+  },
+  {
+    "slug": "/capture/line-item-extraction",
+    "title": "Line-Item Extraction",
+    "categoryLabel": "Capture",
+    "eyebrow": "Detailed Capture"
+  },
+  {
+    "slug": "/capture/amount-in-words-cross-check",
+    "title": "Amount-In-Words Cross-Check",
+    "categoryLabel": "Capture",
+    "eyebrow": "Accuracy Guard"
+  },
+  {
+    "slug": "/capture/vendor-and-invoice-metadata-auto-fill",
+    "title": "Vendor & Invoice Metadata Auto-Fill",
+    "categoryLabel": "Capture",
+    "eyebrow": "Form Automation"
+  },
+  {
+    "slug": "/capture/selecting-tds-section-and-rate-at-entry",
+    "title": "Selecting TDS Section & Rate At Entry",
+    "categoryLabel": "Capture",
+    "eyebrow": "Tax At Source"
+  },
+  {
+    "slug": "/capture/automatic-tds-and-net-payable-math",
+    "title": "Automatic TDS & Net Payable Math",
+    "categoryLabel": "Capture",
+    "eyebrow": "Tax Calculation"
+  },
+  {
+    "slug": "/capture/carrying-gst-details-through-workflow",
+    "title": "Carrying GST Details Through Workflow",
+    "categoryLabel": "Capture",
+    "eyebrow": "Tax Continuity"
+  },
+  {
+    "slug": "/capture/duplicate-invoice-checks",
+    "title": "Duplicate Invoice Checks",
+    "categoryLabel": "Capture",
+    "eyebrow": "Built-In Check"
+  },
+  {
+    "slug": "/capture/resubmitting-rejected-expenses-cleanly",
+    "title": "Resubmitting Rejected Expenses Cleanly",
+    "categoryLabel": "Capture",
+    "eyebrow": "Duplicate Exception"
+  },
+  {
+    "slug": "/capture/invoice-age-limits",
+    "title": "Invoice Age Limits",
+    "categoryLabel": "Capture",
+    "eyebrow": "Policy Gate"
+  },
+  {
+    "slug": "/capture/required-field-validation-before-review",
+    "title": "Required Field Validation Before Review",
+    "categoryLabel": "Capture",
+    "eyebrow": "Submission Hygiene"
+  },
+  {
+    "slug": "/capture/selecting-registered-vendors",
+    "title": "Selecting Registered Vendors",
+    "categoryLabel": "Capture",
+    "eyebrow": "Payee Routing"
+  },
+  {
+    "slug": "/capture/custom-payees-with-upi",
+    "title": "Custom Payees With UPI",
+    "categoryLabel": "Capture",
+    "eyebrow": "One-Off Payments"
+  },
+  {
+    "slug": "/capture/choosing-petty-cash-vs-vendor-payment-pool",
+    "title": "Choosing Petty Cash Vs. Vendor Payment Pool",
+    "categoryLabel": "Capture",
+    "eyebrow": "Fund Allocation"
+  },
+  {
+    "slug": "/capture/picking-an-approver-never-yourself",
+    "title": "Picking An Approver (Never Yourself)",
+    "categoryLabel": "Capture",
+    "eyebrow": "Maker-Checker Control"
+  },
+  {
+    "slug": "/capture/auto-approved-direct-to-finance-routing",
+    "title": "Auto-Approved Direct-To-Finance Routing",
+    "categoryLabel": "Capture",
+    "eyebrow": "Fast-Track Flow"
+  },
+  {
+    "slug": "/capture/pre-submission-review-screen",
+    "title": "Pre-Submission Review Screen",
+    "categoryLabel": "Capture",
+    "eyebrow": "Final Verification"
+  },
+  {
+    "slug": "/capture/supported-invoice-file-formats",
+    "title": "Supported Invoice File Formats",
+    "categoryLabel": "Capture",
+    "eyebrow": "File Ingestion"
+  },
+  {
+    "slug": "/capture/expense-categories-list",
+    "title": "Expense Categories List",
+    "categoryLabel": "Capture",
+    "eyebrow": "Spend Classification"
+  },
+  {
+    "slug": "/capture/marking-expenses-urgent-and-setting-reminders",
+    "title": "Marking Expenses Urgent & Setting Reminders",
+    "categoryLabel": "Capture",
+    "eyebrow": "Priority Handling"
+  },
+  {
+    "slug": "/capture/mobile-and-pwa-invoice-capture",
+    "title": "Mobile & PWA Invoice Capture",
+    "categoryLabel": "Capture",
+    "eyebrow": "Field Submission"
+  },
+  {
+    "slug": "/approvals",
+    "title": "Approvals",
+    "categoryLabel": "Approvals",
+    "eyebrow": "04 / Approvals"
+  },
+  {
+    "slug": "/approvals/single-screen-approval",
+    "title": "Single-Screen Approval",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Reviewer UX"
+  },
+  {
+    "slug": "/approvals/gross-tds-and-net-payable-breakdown-review",
+    "title": "Gross, TDS & Net Payable Breakdown Review",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Financial Accuracy"
+  },
+  {
+    "slug": "/approvals/reviewing-attached-invoices-and-line-items",
+    "title": "Reviewing Attached Invoices & Line Items",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Audit Visibility"
+  },
+  {
+    "slug": "/approvals/inspecting-payee-and-full-approval-history",
+    "title": "Inspecting Payee & Full Approval History",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Traceability"
+  },
+  {
+    "slug": "/approvals/assigning-the-finance-user-on-approval",
+    "title": "Assigning The Finance User On Approval",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Clear Handoff"
+  },
+  {
+    "slug": "/approvals/required-rejection-reasons",
+    "title": "Required Rejection Reasons",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Constructive Control"
+  },
+  {
+    "slug": "/approvals/pending-and-history-approval-tabs",
+    "title": "Pending & History Approval Tabs",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Queue Organization"
+  },
+  {
+    "slug": "/approvals/approval-search-and-filters",
+    "title": "Approval Search & Filters",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Fast Lookup"
+  },
+  {
+    "slug": "/approvals/approver-vs-org-admin-queue-scope",
+    "title": "Approver Vs. Org Admin Queue Scope",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Visibility Boundaries"
+  },
+  {
+    "slug": "/approvals/auto-approval-within-limits",
+    "title": "Auto-Approval Within Limits",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Smart Automation"
+  },
+  {
+    "slug": "/approvals/auto-approval-and-fund-balance-verification",
+    "title": "Auto-Approval & Fund Balance Verification",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Budget Guardrail"
+  },
+  {
+    "slug": "/approvals/manual-edits-policy",
+    "title": "Manual Edits Policy",
+    "categoryLabel": "Approvals",
+    "eyebrow": "AI Governance"
+  },
+  {
+    "slug": "/approvals/org-admin-approval-toggle",
+    "title": "Org Admin Approval Toggle",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Executive Governance"
+  },
+  {
+    "slug": "/approvals/no-self-approval-rule",
+    "title": "No Self-Approval Rule",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Server-Enforced Rule"
+  },
+  {
+    "slug": "/approvals/cross-company-super-admin-approvals",
+    "title": "Cross-Company Super Admin Approvals",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Route: /super-admin/approvals"
+  },
+  {
+    "slug": "/approvals/adding-new-vendors-during-approval",
+    "title": "Adding New Vendors During Approval",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Organic Vendor Growth"
+  },
+  {
+    "slug": "/approvals/urgency-and-reminder-signals-in-approvals",
+    "title": "Urgency & Reminder Signals In Approvals",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Priority Triage"
+  },
+  {
+    "slug": "/approvals/rejection-notification-and-correction-loop",
+    "title": "Rejection Notification & Correction Loop",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Feedback Loop"
+  },
+  {
+    "slug": "/approvals/database-level-approval-verification",
+    "title": "Database-Level Approval Verification",
+    "categoryLabel": "Approvals",
+    "eyebrow": "Integrity Guarantee"
+  },
+  {
+    "slug": "/payments",
+    "title": "Payments",
+    "categoryLabel": "Payments",
+    "eyebrow": "05 / Finance & Payments"
+  },
+  {
+    "slug": "/payments/awaiting-payment-queue",
+    "title": "Awaiting Payment Queue",
+    "categoryLabel": "Payments",
+    "eyebrow": "Finance Workflow"
+  },
+  {
+    "slug": "/payments/paid-expenses-archive",
+    "title": "Paid Expenses Archive",
+    "categoryLabel": "Payments",
+    "eyebrow": "Completed Ledger"
+  },
+  {
+    "slug": "/payments/search-by-invoice-vendor-or-tds",
+    "title": "Search By Invoice, Vendor Or TDS",
+    "categoryLabel": "Payments",
+    "eyebrow": "Queue Filtering"
+  },
+  {
+    "slug": "/payments/recording-transaction-references",
+    "title": "Recording Transaction References",
+    "categoryLabel": "Payments",
+    "eyebrow": "Payment Traceability"
+  },
+  {
+    "slug": "/payments/payment-date-and-back-dated-payments",
+    "title": "Payment Date & Back-Dated Payments",
+    "categoryLabel": "Payments",
+    "eyebrow": "Accurate Ledger Dates"
+  },
+  {
+    "slug": "/payments/attaching-payment-proof",
+    "title": "Attaching Payment Proof",
+    "categoryLabel": "Payments",
+    "eyebrow": "Audit Evidence"
+  },
+  {
+    "slug": "/payments/rejecting-approved-expenses-before-payment",
+    "title": "Rejecting Approved Expenses Before Payment",
+    "categoryLabel": "Payments",
+    "eyebrow": "Second-Line Defense"
+  },
+  {
+    "slug": "/payments/urgent-expense-highlighting-in-queue",
+    "title": "Urgent Expense Highlighting In Queue",
+    "categoryLabel": "Payments",
+    "eyebrow": "Priority Settlement"
+  },
+  {
+    "slug": "/payments/petty-cash-monthly-pool",
+    "title": "Petty Cash Monthly Pool",
+    "categoryLabel": "Payments",
+    "eyebrow": "Fund Pool 1"
+  },
+  {
+    "slug": "/payments/vendor-payments-pool",
+    "title": "Vendor Payments Pool",
+    "categoryLabel": "Payments",
+    "eyebrow": "Fund Pool 2"
+  },
+  {
+    "slug": "/payments/database-fund-verification",
+    "title": "Database Fund Verification",
+    "categoryLabel": "Payments",
+    "eyebrow": "Zero Overdraft"
+  },
+  {
+    "slug": "/payments/pool-limit-block-messaging",
+    "title": "Pool Limit Block Messaging",
+    "categoryLabel": "Payments",
+    "eyebrow": "Clear Feedback"
+  },
+  {
+    "slug": "/payments/petty-cash-top-up-requests",
+    "title": "Petty Cash Top-Up Requests",
+    "categoryLabel": "Payments",
+    "eyebrow": "Replenishment Workflow"
+  },
+  {
+    "slug": "/payments/settling-one-off-custom-upi-payments",
+    "title": "Settling One-Off Custom UPI Payments",
+    "categoryLabel": "Payments",
+    "eyebrow": "India Instant Payouts"
+  },
+  {
+    "slug": "/payments/india-bank-transfers-account-and-ifsc",
+    "title": "India Bank Transfers (Account & IFSC)",
+    "categoryLabel": "Payments",
+    "eyebrow": "India Banking"
+  },
+  {
+    "slug": "/payments/uae-iban-and-swift-bic-transfers",
+    "title": "UAE IBAN & SWIFT/BIC Transfers",
+    "categoryLabel": "Payments",
+    "eyebrow": "UAE Banking"
+  },
+  {
+    "slug": "/payments/multi-currency-company-support",
+    "title": "Multi-Currency Company Support",
+    "categoryLabel": "Payments",
+    "eyebrow": "Cross-Border Operations"
+  },
+  {
+    "slug": "/payments/payment-proof-emails-for-vendors",
+    "title": "Payment Proof Emails For Vendors",
+    "categoryLabel": "Payments",
+    "eyebrow": "Vendor Communication"
+  },
+  {
+    "slug": "/payments/cross-company-payment-oversight",
+    "title": "Cross-Company Payment Oversight",
+    "categoryLabel": "Payments",
+    "eyebrow": "Group Treasury"
+  },
+  {
+    "slug": "/payments/monthly-petty-cash-cycles-and-discipline",
+    "title": "Monthly Petty Cash Cycles & Discipline",
+    "categoryLabel": "Payments",
+    "eyebrow": "Recurring Controls"
+  },
+  {
+    "slug": "/payments/managing-urgent-and-custom-payee-settlements",
+    "title": "Managing Urgent & Custom Payee Settlements",
+    "categoryLabel": "Payments",
+    "eyebrow": "Exception Workflows"
+  },
+  {
+    "slug": "/payments/end-of-period-payment-and-tds-reconciliation",
+    "title": "End-Of-Period Payment & TDS Reconciliation",
+    "categoryLabel": "Payments",
+    "eyebrow": "Month-End Close"
+  },
+  {
+    "slug": "/payments/tracking-vendor-payment-status-end-to-end",
+    "title": "Tracking Vendor Payment Status End-To-End",
+    "categoryLabel": "Payments",
+    "eyebrow": "Full Visibility"
+  },
+  {
+    "slug": "/payments/connecting-vendor-payouts-to-government-tds-deposits",
+    "title": "Connecting Vendor Payouts To Government TDS Deposits",
+    "categoryLabel": "Payments",
+    "eyebrow": "Tax Settlement"
+  },
+  {
+    "slug": "/tax",
+    "title": "Tax",
+    "categoryLabel": "Tax",
+    "eyebrow": "Regional Tax Control"
+  },
+  {
+    "slug": "/tax/indian-tds-workflow-overview",
+    "title": "Indian TDS Workflow Overview",
+    "categoryLabel": "Tax",
+    "eyebrow": "India Tax Compliance"
+  },
+  {
+    "slug": "/tax/tds-challan-and-deposits",
+    "title": "TDS Challan & Deposits",
+    "categoryLabel": "Tax",
+    "eyebrow": "Legal Remittance"
+  },
+  {
+    "slug": "/tax/separating-outstanding-vs-deposited-tds",
+    "title": "Separating Outstanding Vs. Deposited TDS",
+    "categoryLabel": "Tax",
+    "eyebrow": "Liability Clarity"
+  },
+  {
+    "slug": "/tax/preparing-tds-data-for-quarterly-filing",
+    "title": "Preparing TDS Data For Quarterly Filing",
+    "categoryLabel": "Tax",
+    "eyebrow": "Export & Return Prep"
+  },
+  {
+    "slug": "/tax/section-194c-contractors",
+    "title": "Section 194C (Contractors)",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194j-professional",
+    "title": "Section 194J (Professional)",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194i-rent-payments",
+    "title": "Section 194I: Rent Payments",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194h-commission-and-brokerage",
+    "title": "Section 194H: Commission & Brokerage",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194a-interest-other-than-securities",
+    "title": "Section 194A: Interest Other Than Securities",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194q-purchase-of-goods",
+    "title": "Section 194Q: Purchase Of Goods",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194o-e-commerce-transactions",
+    "title": "Section 194O: E-Commerce Transactions",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-195-payments-to-non-residents",
+    "title": "Section 195: Payments To Non-Residents",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194ia-sale-of-immovable-property",
+    "title": "Section 194IA: Sale Of Immovable Property",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194d-insurance-commission",
+    "title": "Section 194D: Insurance Commission",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194r-benefits-and-perquisites",
+    "title": "Section 194R: Benefits & Perquisites",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-192-salary-tds",
+    "title": "Section 192: Salary TDS",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-192a-pf-withdrawals",
+    "title": "Section 192A: PF Withdrawals",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194-tds-on-dividend",
+    "title": "Section 194: TDS On Dividend",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/section-194b-lottery-and-prize-winnings",
+    "title": "Section 194B: Lottery & Prize Winnings",
+    "categoryLabel": "Tax",
+    "eyebrow": "Indian TDS Section"
+  },
+  {
+    "slug": "/tax/indian-gst-invoice-handling",
+    "title": "Indian GST Invoice Handling",
+    "categoryLabel": "Tax",
+    "eyebrow": "India Indirect Tax"
+  },
+  {
+    "slug": "/tax/gst-number-lookup-and-auto-fetch",
+    "title": "GST Number Lookup & Auto-Fetch",
+    "categoryLabel": "Tax",
+    "eyebrow": "Automated Vendor Data"
+  },
+  {
+    "slug": "/tax/uae-vat-and-trn-compliance",
+    "title": "UAE VAT & TRN Compliance",
+    "categoryLabel": "Tax",
+    "eyebrow": "UAE Tax Framework"
+  },
+  {
+    "slug": "/tax/uae-vat-invoice-capture-and-extraction",
+    "title": "UAE VAT Invoice Capture & Extraction",
+    "categoryLabel": "Tax",
+    "eyebrow": "UAE OCR"
+  },
+  {
+    "slug": "/tax/operating-india-and-uae-tax-workflows-together",
+    "title": "Operating India & UAE Tax Workflows Together",
+    "categoryLabel": "Tax",
+    "eyebrow": "Dual-Region Architecture"
+  },
+  {
+    "slug": "/vendors",
+    "title": "Vendors",
+    "categoryLabel": "Vendors",
+    "eyebrow": "06 / Vendor Management"
+  },
+  {
+    "slug": "/vendors/one-vendor-master-per-company",
+    "title": "One Vendor Master Per Company",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Data Hygiene"
+  },
+  {
+    "slug": "/vendors/india-gst-ready-vendors",
+    "title": "India GST-Ready Vendors",
+    "categoryLabel": "Vendors",
+    "eyebrow": "India Supplier Profiles"
+  },
+  {
+    "slug": "/vendors/automatic-gstin-business-fetch",
+    "title": "Automatic GSTIN Business Fetch",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Zero-Typo Onboarding"
+  },
+  {
+    "slug": "/vendors/vendor-pan-and-tan-storage",
+    "title": "Vendor PAN & TAN Storage",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Direct Tax Readiness"
+  },
+  {
+    "slug": "/vendors/indian-bank-account-ifsc-and-branch-records",
+    "title": "Indian Bank Account, IFSC & Branch Records",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Settlement Accuracy"
+  },
+  {
+    "slug": "/vendors/registered-vendor-upi-id-management",
+    "title": "Registered Vendor UPI ID Management",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Fast Indian Payments"
+  },
+  {
+    "slug": "/vendors/uae-vat-ready-vendors",
+    "title": "UAE VAT-Ready Vendors",
+    "categoryLabel": "Vendors",
+    "eyebrow": "UAE Supplier Profiles"
+  },
+  {
+    "slug": "/vendors/uae-trn-tax-registration-number-tracking",
+    "title": "UAE TRN (Tax Registration Number) Tracking",
+    "categoryLabel": "Vendors",
+    "eyebrow": "UAE Tax Compliance"
+  },
+  {
+    "slug": "/vendors/uae-iban-swift-bic-and-account-holder-records",
+    "title": "UAE IBAN, SWIFT/BIC & Account Holder Records",
+    "categoryLabel": "Vendors",
+    "eyebrow": "International Transfers"
+  },
+  {
+    "slug": "/vendors/multi-currency-vendor-profiles",
+    "title": "Multi-Currency Vendor Profiles",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Global Suppliers"
+  },
+  {
+    "slug": "/vendors/vendor-agreements-on-file",
+    "title": "Vendor Agreements On File",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Contract Visibility"
+  },
+  {
+    "slug": "/vendors/creating-vendors-from-real-invoices",
+    "title": "Creating Vendors From Real Invoices",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Organic Onboarding"
+  },
+  {
+    "slug": "/vendors/vendor-billing-address-contacts-and-active-status",
+    "title": "Vendor Billing Address, Contacts & Active Status",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Master Maintenance"
+  },
+  {
+    "slug": "/vendors/cross-company-vendor-directory",
+    "title": "Cross-Company Vendor Directory",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Super Admin View"
+  },
+  {
+    "slug": "/vendors/custom-one-off-payees-vs-registered-vendors",
+    "title": "Custom One-Off Payees Vs. Registered Vendors",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Payee Strategy"
+  },
+  {
+    "slug": "/vendors/india-and-uae-vendor-onboarding-checklist",
+    "title": "India & UAE Vendor Onboarding Checklist",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Operational Guide"
+  },
+  {
+    "slug": "/vendors/preventing-payouts-to-wrong-bank-accounts",
+    "title": "Preventing Payouts To Wrong Bank Accounts",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Payment Safety"
+  },
+  {
+    "slug": "/vendors/grouping-spend-accurately-by-vendor",
+    "title": "Grouping Spend Accurately By Vendor",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Spend Visibility"
+  },
+  {
+    "slug": "/vendors/vendor-contact-person-email-and-phone",
+    "title": "Vendor Contact Person, Email & Phone",
+    "categoryLabel": "Vendors",
+    "eyebrow": "Supplier Contacts"
+  },
+  {
+    "slug": "/insights",
+    "title": "Insights",
+    "categoryLabel": "Insights",
+    "eyebrow": "07 / Insights & Reporting"
+  },
+  {
+    "slug": "/insights/live-role-dashboard",
+    "title": "Live Role Dashboard",
+    "categoryLabel": "Insights",
+    "eyebrow": "Real-Time Overview"
+  },
+  {
+    "slug": "/insights/custom-date-range-spend-filtering",
+    "title": "Custom Date-Range Spend Filtering",
+    "categoryLabel": "Insights",
+    "eyebrow": "Flexible Periods"
+  },
+  {
+    "slug": "/insights/spend-by-category-breakdown",
+    "title": "Spend By Category Breakdown",
+    "categoryLabel": "Insights",
+    "eyebrow": "Category Analytics"
+  },
+  {
+    "slug": "/insights/vendor-spending-totals",
+    "title": "Vendor Spending Totals",
+    "categoryLabel": "Insights",
+    "eyebrow": "Spending & Planning"
+  },
+  {
+    "slug": "/insights/staff-pending-requests-view",
+    "title": "Staff Pending Requests View",
+    "categoryLabel": "Insights",
+    "eyebrow": "Pipeline Bottlenecks"
+  },
+  {
+    "slug": "/insights/payment-calendar-overview",
+    "title": "Payment Calendar Overview",
+    "categoryLabel": "Insights",
+    "eyebrow": "Cashflow Planning"
+  },
+  {
+    "slug": "/insights/flagging-overdue-and-unplanned-expenses",
+    "title": "Flagging Overdue & Unplanned Expenses",
+    "categoryLabel": "Insights",
+    "eyebrow": "Cash Discipline"
+  },
+  {
+    "slug": "/insights/role-formatted-excel-exports",
+    "title": "Role-Formatted Excel Exports",
+    "categoryLabel": "Insights",
+    "eyebrow": "Spreadsheet Reporting"
+  },
+  {
+    "slug": "/insights/my-expenses-excel-export",
+    "title": "My Expenses Excel Export",
+    "categoryLabel": "Insights",
+    "eyebrow": "Maker Exports"
+  },
+  {
+    "slug": "/insights/approver-excel-export",
+    "title": "Approver Excel Export",
+    "categoryLabel": "Insights",
+    "eyebrow": "Reviewer Exports"
+  },
+  {
+    "slug": "/insights/finance-excel-export",
+    "title": "Finance Excel Export",
+    "categoryLabel": "Insights",
+    "eyebrow": "Accounting Exports"
+  },
+  {
+    "slug": "/insights/whole-company-super-exports",
+    "title": "Whole-Company Super Exports",
+    "categoryLabel": "Insights",
+    "eyebrow": "Full-Entity Pack"
+  },
+  {
+    "slug": "/insights/dedicated-tds-excel-worksheet",
+    "title": "Dedicated TDS Excel Worksheet",
+    "categoryLabel": "Insights",
+    "eyebrow": "Tax Export"
+  },
+  {
+    "slug": "/insights/scheduled-email-reports",
+    "title": "Scheduled Email Reports",
+    "categoryLabel": "Insights",
+    "eyebrow": "Automated Delivery"
+  },
+  {
+    "slug": "/insights/daily-weekly-and-bi-weekly-report-schedules",
+    "title": "Daily, Weekly & Bi-Weekly Report Schedules",
+    "categoryLabel": "Insights",
+    "eyebrow": "Operational Schedules"
+  },
+  {
+    "slug": "/insights/monthly-report-schedules-1st-15th-last-day-and-custom",
+    "title": "Monthly Report Schedules (1st, 15th, Last Day & Custom)",
+    "categoryLabel": "Insights",
+    "eyebrow": "Monthly Close Schedules"
+  },
+  {
+    "slug": "/insights/one-time-custom-section-reports",
+    "title": "One-Time Custom Section Reports",
+    "categoryLabel": "Insights",
+    "eyebrow": "Ad-Hoc Packs"
+  },
+  {
+    "slug": "/insights/cross-company-platform-analytics",
+    "title": "Cross-Company Platform Analytics",
+    "categoryLabel": "Insights",
+    "eyebrow": "Route: /super-admin/analytics"
+  },
+  {
+    "slug": "/insights/status-breakdowns-and-top-submitters",
+    "title": "Status Breakdowns & Top Submitters",
+    "categoryLabel": "Insights",
+    "eyebrow": "Operational Diagnostics"
+  },
+  {
+    "slug": "/notifications",
+    "title": "Notifications",
+    "categoryLabel": "Notifications",
+    "eyebrow": "08 / Notifications"
+  },
+  {
+    "slug": "/notifications/role-based-notification-event-matrix",
+    "title": "Role-Based Notification Event Matrix",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Targeted Routing"
+  },
+  {
+    "slug": "/notifications/expense-submitted-alerts",
+    "title": "Expense Submitted Alerts",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Stage 1 Alert"
+  },
+  {
+    "slug": "/notifications/approved-and-auto-approved-alerts",
+    "title": "Approved & Auto-Approved Alerts",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Stage 2 Alert"
+  },
+  {
+    "slug": "/notifications/rejection-alerts-with-written-reasons",
+    "title": "Rejection Alerts With Written Reasons",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Exception Alert"
+  },
+  {
+    "slug": "/notifications/payment-confirmation-alerts",
+    "title": "Payment Confirmation Alerts",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Settlement Alert"
+  },
+  {
+    "slug": "/notifications/bundled-email-digests",
+    "title": "Bundled Email Digests",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Calm Inbox Design"
+  },
+  {
+    "slug": "/notifications/instant-vs-10-minute-batched-email-settings",
+    "title": "Instant Vs. 10-Minute Batched Email Settings",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Company Preference"
+  },
+  {
+    "slug": "/notifications/deep-email-links",
+    "title": "Deep Email Links",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Zero-Friction Navigation"
+  },
+  {
+    "slug": "/notifications/urgency-flags-and-countdown-reminders",
+    "title": "Urgency Flags & Countdown Reminders",
+    "categoryLabel": "Notifications",
+    "eyebrow": "SLA & Escalation"
+  },
+  {
+    "slug": "/notifications/vendor-ready-payment-proof-emails",
+    "title": "Vendor-Ready Payment Proof Emails",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Remittance Sharing"
+  },
+  {
+    "slug": "/notifications/automated-welcome-password-and-account-emails",
+    "title": "Automated Welcome, Password & Account Emails",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Lifecycle & Security Emails"
+  },
+  {
+    "slug": "/notifications/instant-in-app-alerts",
+    "title": "Instant In-App Alerts",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Live Workspace Feedback"
+  },
+  {
+    "slug": "/notifications/editable-system-email-templates",
+    "title": "Editable System Email Templates",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Super Admin Customization"
+  },
+  {
+    "slug": "/notifications/organization-registration-status-emails",
+    "title": "Organization Registration Status Emails",
+    "categoryLabel": "Notifications",
+    "eyebrow": "Onboarding Alerts"
+  },
+  {
+    "slug": "/integrations",
+    "title": "Integrations",
+    "categoryLabel": "Integrations",
+    "eyebrow": "10 / Integrations & API"
+  },
+  {
+    "slug": "/integrations/data-platform-api",
+    "title": "Data Platform API",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Outbound Connectivity"
+  },
+  {
+    "slug": "/integrations/scoped-api-keys",
+    "title": "Scoped API Keys",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Least-Privilege Access"
+  },
+  {
+    "slug": "/integrations/multi-company-api-key-scoping",
+    "title": "Multi-Company API Key Scoping",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Entity Isolation"
+  },
+  {
+    "slug": "/integrations/api-key-hashing-one-time-display-and-instant-revocation",
+    "title": "API Key Hashing, One-Time Display & Instant Revocation",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Credential Security"
+  },
+  {
+    "slug": "/integrations/expenses-gateway-endpoint",
+    "title": "Expenses Gateway Endpoint",
+    "categoryLabel": "Integrations",
+    "eyebrow": "API Reference Example"
+  },
+  {
+    "slug": "/integrations/approvals-and-finance-api-scopes",
+    "title": "Approvals & Finance API Scopes",
+    "categoryLabel": "Integrations",
+    "eyebrow": "API Scopes"
+  },
+  {
+    "slug": "/integrations/vendors-users-organizations-and-logs-api-scopes",
+    "title": "Vendors, Users, Organizations & Logs API Scopes",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Governance & Directory Scopes"
+  },
+  {
+    "slug": "/integrations/connecting-bi-tools-and-data-warehouses",
+    "title": "Connecting BI Tools & Data Warehouses",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Analytics Pipeline"
+  },
+  {
+    "slug": "/integrations/connecting-accounting-systems",
+    "title": "Connecting Accounting Systems",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Bookkeeping Sync"
+  },
+  {
+    "slug": "/integrations/external-expense-webhook",
+    "title": "External Expense Webhook",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Inbound Connectivity"
+  },
+  {
+    "slug": "/integrations/generating-per-company-webhook-url-and-key",
+    "title": "Generating Per-Company Webhook URL & Key",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Inbound Setup"
+  },
+  {
+    "slug": "/integrations/reviewing-synced-external-expenses-separately",
+    "title": "Reviewing Synced External Expenses Separately",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Inbound Hygiene"
+  },
+  {
+    "slug": "/integrations/revoking-webhook-connections-anytime",
+    "title": "Revoking Webhook Connections Anytime",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Kill Switch"
+  },
+  {
+    "slug": "/integrations/super-admin-onboarding",
+    "title": "Super Admin Onboarding",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Route: /super-admin/organizations"
+  },
+  {
+    "slug": "/integrations/global-defaults-petty-cash-and-max-invoice-age",
+    "title": "Global Defaults (Petty Cash & Max Invoice Age)",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Route: /super-admin/settings"
+  },
+  {
+    "slug": "/integrations/super-admin-email-templates-editor",
+    "title": "Super Admin Email Templates Editor",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Communication Control"
+  },
+  {
+    "slug": "/integrations/smtp-and-cloud-storage",
+    "title": "SMTP & Cloud Storage",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Route: /super-admin/integrations"
+  },
+  {
+    "slug": "/integrations/reaching-stakeholders-who-never-log-in",
+    "title": "Reaching Stakeholders Who Never Log In",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Extended Connectivity"
+  },
+  {
+    "slug": "/integrations/super-admin-platform-reports-and-directory",
+    "title": "Super Admin Platform Reports & Directory",
+    "categoryLabel": "Integrations",
+    "eyebrow": "Route: /super-admin/reports"
+  },
+  {
+    "slug": "/trust-and-security",
+    "title": "Trust & Security",
+    "categoryLabel": "Trust",
+    "eyebrow": "11 / Security & Reliability"
+  },
+  {
+    "slug": "/trust-and-security/company-data-isolation",
+    "title": "Company Data Isolation",
+    "categoryLabel": "Trust",
+    "eyebrow": "Multi-Tenant Security"
+  },
+  {
+    "slug": "/trust-and-security/server-side-business-rules",
+    "title": "Server-Side Business Rules",
+    "categoryLabel": "Trust",
+    "eyebrow": "Tamper-Proof Controls"
+  },
+  {
+    "slug": "/trust-and-security/duplicate-invoice-protection",
+    "title": "Duplicate Invoice Protection",
+    "categoryLabel": "Trust",
+    "eyebrow": "Double-Pay Prevention"
+  },
+  {
+    "slug": "/trust-and-security/accountable-approval-history",
+    "title": "Accountable Approval History",
+    "categoryLabel": "Trust",
+    "eyebrow": "Transaction Auditability"
+  },
+  {
+    "slug": "/trust-and-security/audit-logs-for-logins-and-actions",
+    "title": "Audit Logs For Logins & Actions",
+    "categoryLabel": "Trust",
+    "eyebrow": "Audit Logging"
+  },
+  {
+    "slug": "/trust-and-security/otp-and-account-security",
+    "title": "OTP & Account Security",
+    "categoryLabel": "Trust",
+    "eyebrow": "Credential Protection"
+  },
+  {
+    "slug": "/trust-and-security/secure-api-access-architecture",
+    "title": "Secure API Access Architecture",
+    "categoryLabel": "Trust",
+    "eyebrow": "Integration Security"
+  },
+  {
+    "slug": "/trust-and-security/works-cleanly-on-phones-tablets-and-desktops",
+    "title": "Works Cleanly On Phones, Tablets & Desktops",
+    "categoryLabel": "Trust",
+    "eyebrow": "Cross-Device Reliability"
+  },
+  {
+    "slug": "/trust-and-security/installable-pwa-app",
+    "title": "Installable PWA App",
+    "categoryLabel": "Trust",
+    "eyebrow": "Zero-Friction App"
+  },
+  {
+    "slug": "/trust-and-security/managed-cloud-hosting",
+    "title": "Managed Cloud Hosting",
+    "categoryLabel": "Trust",
+    "eyebrow": "Zero Maintenance"
+  },
+  {
+    "slug": "/trust-and-security/preventing-unauthorized-approvals-and-payouts",
+    "title": "Preventing Unauthorized Approvals & Payouts",
+    "categoryLabel": "Trust",
+    "eyebrow": "Internal Controls"
+  },
+  {
+    "slug": "/trust-and-security/dual-gate-fund-pool-protection",
+    "title": "Dual-Gate Fund Pool Protection",
+    "categoryLabel": "Trust",
+    "eyebrow": "Liquidity Safeguard"
+  },
+  {
+    "slug": "/trust-and-security/transparent-product-scope-and-verified-capabilities",
+    "title": "Transparent Product Scope & Verified Capabilities",
+    "categoryLabel": "Trust",
+    "eyebrow": "Honest Documentation"
+  },
+  {
+    "slug": "/trust-and-security/end-to-end-continuous-audit-trail",
+    "title": "End-To-End Continuous Audit Trail",
+    "categoryLabel": "Trust",
+    "eyebrow": "Complete Traceability"
+  },
+  {
+    "slug": "/calculators",
+    "title": "Calculators",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Interactive Tools Suite"
+  },
+  {
+    "slug": "/calculators/tds-and-net-payable-calculator",
+    "title": "TDS & Net Payable Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "All 15 Indian TDS Sections"
+  },
+  {
+    "slug": "/calculators/indian-gst-breakdown-calculator",
+    "title": "Indian GST Breakdown Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "CGST + SGST Vs. IGST"
+  },
+  {
+    "slug": "/calculators/uae-5-vat-calculator",
+    "title": "UAE 5% VAT Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "UAE Tax Invoices"
+  },
+  {
+    "slug": "/calculators/gross-up-tds-calculator",
+    "title": "Gross-Up TDS Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Net-Of-Tax Contracts"
+  },
+  {
+    "slug": "/calculators/section-194c-calculator",
+    "title": "Section 194C Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Section 194C Math"
+  },
+  {
+    "slug": "/calculators/section-194j-calculator",
+    "title": "Section 194J Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Section 194J Math"
+  },
+  {
+    "slug": "/calculators/section-194i-rent-tds-calculator",
+    "title": "Section 194I (Rent) TDS Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Section 194I Math"
+  },
+  {
+    "slug": "/calculators/section-194q-0-1-purchase-of-goods-calculator",
+    "title": "Section 194Q (0.1%) Purchase Of Goods Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Section 194Q Math"
+  },
+  {
+    "slug": "/calculators/petty-cash-burn-calculator",
+    "title": "Petty Cash Burn Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Petty Cash Pool"
+  },
+  {
+    "slug": "/calculators/vendor-pool-runway-calculator",
+    "title": "Vendor Pool Runway Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Vendor Pool Guardrail"
+  },
+  {
+    "slug": "/calculators/batch-net-payable-calculator",
+    "title": "Batch Net Payable Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Payment Run Batching"
+  },
+  {
+    "slug": "/calculators/invoice-age-and-overdue-calculator",
+    "title": "Invoice Age & Overdue Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Policy & Calendar Check"
+  },
+  {
+    "slug": "/calculators/currency-reference-estimator",
+    "title": "Currency Reference Estimator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Treasury Planning"
+  },
+  {
+    "slug": "/calculators/category-spend-allocation-calculator",
+    "title": "Category Spend Allocation Calculator",
+    "categoryLabel": "Calculators",
+    "eyebrow": "Category Planning"
+  },
+  {
+    "slug": "/use-cases",
+    "title": "Use Cases",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Real-World Applications"
+  },
+  {
+    "slug": "/use-cases/multi-company-holding-groups",
+    "title": "Multi-Company Holding Groups",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Group Finance"
+  },
+  {
+    "slug": "/use-cases/india-uae-operations",
+    "title": "India-UAE Operations",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Regional Corridor"
+  },
+  {
+    "slug": "/use-cases/construction-and-contracting-194c-194i",
+    "title": "Construction & Contracting (194C / 194I)",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Contractor Spend"
+  },
+  {
+    "slug": "/use-cases/professional-services-and-agencies-194j",
+    "title": "Professional Services & Agencies (194J)",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Advisory & Retainers"
+  },
+  {
+    "slug": "/use-cases/e-commerce-and-logistics-operations",
+    "title": "E-Commerce & Logistics Operations",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "High-Volume Invoices"
+  },
+  {
+    "slug": "/use-cases/retail-and-multi-branch-petty-cash",
+    "title": "Retail & Multi-Branch Petty Cash",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Branch Spend Control"
+  },
+  {
+    "slug": "/use-cases/hospitality-and-events-management",
+    "title": "Hospitality & Events Management",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Events & Suppliers"
+  },
+  {
+    "slug": "/use-cases/manufacturing-and-goods-procurement-194q",
+    "title": "Manufacturing & Goods Procurement (194Q)",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Supply Chain Bills"
+  },
+  {
+    "slug": "/use-cases/technology-and-saas-procurement",
+    "title": "Technology & SaaS Procurement",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Software & Global Bills"
+  },
+  {
+    "slug": "/use-cases/multi-location-clinics-and-diagnostic-labs",
+    "title": "Multi-Location Clinics & Diagnostic Labs",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Healthcare Operations"
+  },
+  {
+    "slug": "/use-cases/real-estate-and-property-management",
+    "title": "Real Estate & Property Management",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Leases & Maintenance"
+  },
+  {
+    "slug": "/use-cases/distribution-and-wholesale-networks",
+    "title": "Distribution & Wholesale Networks",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Regional Warehouses"
+  },
+  {
+    "slug": "/use-cases/family-offices-and-multi-entity-groups",
+    "title": "Family Offices & Multi-Entity Groups",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Cross-Entity Governance"
+  },
+  {
+    "slug": "/use-cases/distributed-finance-and-remote-approver-teams",
+    "title": "Distributed Finance & Remote Approver Teams",
+    "categoryLabel": "Use Cases",
+    "eyebrow": "Async Remote Flow"
+  },
+  {
+    "slug": "/guides",
+    "title": "Guides",
+    "categoryLabel": "Guides",
+    "eyebrow": "Practical Playbooks"
+  },
+  {
+    "slug": "/guides/registering-an-organization",
+    "title": "Registering An Organization",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 01 · Onboarding"
+  },
+  {
+    "slug": "/guides/switching-companies-and-roles",
+    "title": "Switching Companies & Roles",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 02 · Workspaces"
+  },
+  {
+    "slug": "/guides/submitting-a-gst-invoice",
+    "title": "Submitting A GST Invoice",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 03 · India Capture"
+  },
+  {
+    "slug": "/guides/submitting-a-uae-vat-invoice",
+    "title": "Submitting A UAE VAT Invoice",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 04 · UAE Capture"
+  },
+  {
+    "slug": "/guides/selecting-the-right-tds-section",
+    "title": "Selecting The Right TDS Section",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 05 · India Tax"
+  },
+  {
+    "slug": "/guides/reviewing-and-approving-expenses",
+    "title": "Reviewing & Approving Expenses",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 06 · Approvals"
+  },
+  {
+    "slug": "/guides/setting-personal-spend-limits",
+    "title": "Setting Personal Spend Limits",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 07 · Spend Governance"
+  },
+  {
+    "slug": "/guides/working-the-finance-payment-queue",
+    "title": "Working The Finance Payment Queue",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 08 · Settlement"
+  },
+  {
+    "slug": "/guides/recording-tds-challans",
+    "title": "Recording TDS Challans",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 09 · Tax Filing Prep"
+  },
+  {
+    "slug": "/guides/requesting-a-petty-cash-top-up",
+    "title": "Requesting A Petty Cash Top-Up",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 10 · Fund Pools"
+  },
+  {
+    "slug": "/guides/onboarding-india-and-uae-vendors",
+    "title": "Onboarding India & UAE Vendors",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 11 · Vendor Master"
+  },
+  {
+    "slug": "/guides/reading-payment-calendar",
+    "title": "Reading Payment Calendar",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 12 · Cash Planning"
+  },
+  {
+    "slug": "/guides/scheduling-recurring-email-and-excel-reports",
+    "title": "Scheduling Recurring Email & Excel Reports",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 13 · Automation"
+  },
+  {
+    "slug": "/guides/setting-up-data-platform-api-keys-and-webhooks",
+    "title": "Setting Up Data Platform API Keys & Webhooks",
+    "categoryLabel": "Guides",
+    "eyebrow": "Guide 14 · Integrations"
+  },
+  {
+    "slug": "/glossary",
+    "title": "Glossary",
+    "categoryLabel": "Glossary",
+    "eyebrow": "Terminology Reference"
+  },
+  {
+    "slug": "/glossary/gstin-goods-and-services-tax-identification-number",
+    "title": "GSTIN (Goods And Services Tax Identification Number)",
+    "categoryLabel": "Glossary",
+    "eyebrow": "India Tax ID"
+  },
+  {
+    "slug": "/glossary/pan-and-tan-identifiers",
+    "title": "PAN & TAN Identifiers",
+    "categoryLabel": "Glossary",
+    "eyebrow": "India Direct Tax"
+  },
+  {
+    "slug": "/glossary/tds-and-section-codes-194c-194j-194i-etc",
+    "title": "TDS & Section Codes (194C, 194J, 194I, Etc.)",
+    "categoryLabel": "Glossary",
+    "eyebrow": "India Withholding Tax"
+  },
+  {
+    "slug": "/glossary/tds-challan-and-deposit-date",
+    "title": "TDS Challan & Deposit Date",
+    "categoryLabel": "Glossary",
+    "eyebrow": "Legal Remittance"
+  },
+  {
+    "slug": "/glossary/uae-trn-and-vat",
+    "title": "UAE TRN & VAT",
+    "categoryLabel": "Glossary",
+    "eyebrow": "UAE Tax System"
+  },
+  {
+    "slug": "/glossary/iban-and-swift-bic",
+    "title": "IBAN & SWIFT / BIC",
+    "categoryLabel": "Glossary",
+    "eyebrow": "UAE & International Banking"
+  },
+  {
+    "slug": "/glossary/upi-id-and-custom-one-off-payees",
+    "title": "UPI ID & Custom One-Off Payees",
+    "categoryLabel": "Glossary",
+    "eyebrow": "India Instant Payments"
+  },
+  {
+    "slug": "/glossary/petty-cash-vs-vendor-payments-pool",
+    "title": "Petty Cash Vs. Vendor Payments Pool",
+    "categoryLabel": "Glossary",
+    "eyebrow": "Fund Pool Architecture"
+  },
+  {
+    "slug": "/glossary/maker-checker-and-auto-approval",
+    "title": "Maker-Checker & Auto-Approval",
+    "categoryLabel": "Glossary",
+    "eyebrow": "Internal Controls"
+  },
+  {
+    "slug": "/faq",
+    "title": "FAQ",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Answers & Clarification"
+  },
+  {
+    "slug": "/faq/faq-expense-capture-and-ai-invoice-reading",
+    "title": "FAQ: Expense Capture & AI Invoice Reading",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Capture FAQs"
+  },
+  {
+    "slug": "/faq/faq-approvals-auto-approval-and-spend-limits",
+    "title": "FAQ: Approvals, Auto-Approval & Spend Limits",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Approvals FAQs"
+  },
+  {
+    "slug": "/faq/faq-finance-queue-tds-challans-and-fund-pools",
+    "title": "FAQ: Finance Queue, TDS Challans & Fund Pools",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Finance FAQs"
+  },
+  {
+    "slug": "/faq/faq-multi-company-workspaces-digests-and-apis",
+    "title": "FAQ: Multi-Company Workspaces, Digests & APIs",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Platform & API FAQs"
+  },
+  {
+    "slug": "/pricing",
+    "title": "Pricing",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Transparent Onboarding"
+  },
+  {
+    "slug": "/legal/privacy",
+    "title": "Privacy",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Legal & Policies"
+  },
+  {
+    "slug": "/legal/terms",
+    "title": "Terms",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Legal & Policies"
+  },
+  {
+    "slug": "/legal/data-isolation-policy",
+    "title": "Data Isolation Policy",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Legal & Policies"
+  },
+  {
+    "slug": "/legal/pwa-and-storage-notice",
+    "title": "PWA & Storage Notice",
+    "categoryLabel": "FAQ",
+    "eyebrow": "Legal & Policies"
+  },
+  {
+    "slug": "/about-us/our-story",
+    "title": "Our Story",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/about-us/mission-and-vision",
+    "title": "Mission & Vision",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/about-us/values",
+    "title": "Values",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/about-us/leadership",
+    "title": "Leadership",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/about-us/team",
+    "title": "Team",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/about-us/locations",
+    "title": "Locations",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/about-us/awards",
+    "title": "Awards",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/products-and-solutions/products",
+    "title": "Products",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/products-and-solutions/services",
+    "title": "Services",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/products-and-solutions/solutions",
+    "title": "Solutions",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/products-and-solutions/industries",
+    "title": "Industries",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/customers",
+    "title": "Customers",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/customers/case-studies",
+    "title": "Case Studies",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/customers/testimonials",
+    "title": "Testimonials",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/customers/success-stories",
+    "title": "Success Stories",
+    "categoryLabel": "Company",
+    "eyebrow": "About & Customers"
+  },
+  {
+    "slug": "/resources",
+    "title": "Resources",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/resources/blog",
+    "title": "Blog",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/resources/expert-perspectives",
+    "title": "Expert Perspectives",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/resources/reports",
+    "title": "Reports",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/resources/whitepapers",
+    "title": "Whitepapers",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/resources/webinars",
+    "title": "Webinars",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/resources/events",
+    "title": "Events",
+    "categoryLabel": "Company",
+    "eyebrow": "Resources"
+  },
+  {
+    "slug": "/partners",
+    "title": "Partners",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/partners/become-a-partner",
+    "title": "Become A Partner",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/partners/find-a-partner",
+    "title": "Find A Partner",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/vendors/become-a-vendor",
+    "title": "Become A Vendor",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/vendors/requirements",
+    "title": "Requirements",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/vendors/policies",
+    "title": "Policies",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/affiliates",
+    "title": "Affiliates",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/affiliates/join",
+    "title": "Join",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/affiliates/terms",
+    "title": "Terms",
+    "categoryLabel": "Company",
+    "eyebrow": "Partners, Vendors & Affiliates"
+  },
+  {
+    "slug": "/corporate/careers",
+    "title": "Careers",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/news",
+    "title": "News",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/media",
+    "title": "Media",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/investors",
+    "title": "Investors",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/sustainability",
+    "title": "Sustainability",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/esg",
+    "title": "ESG",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/csr",
+    "title": "CSR",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/corporate/governance",
+    "title": "Governance",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate"
+  },
+  {
+    "slug": "/trust-and-security/security",
+    "title": "Security",
+    "categoryLabel": "Company",
+    "eyebrow": "Trust Centre"
+  },
+  {
+    "slug": "/trust-and-security/privacy",
+    "title": "Privacy",
+    "categoryLabel": "Company",
+    "eyebrow": "Trust Centre"
+  },
+  {
+    "slug": "/trust-and-security/compliance",
+    "title": "Compliance",
+    "categoryLabel": "Company",
+    "eyebrow": "Trust Centre"
+  },
+  {
+    "slug": "/trust-and-security/certifications",
+    "title": "Certifications",
+    "categoryLabel": "Company",
+    "eyebrow": "Trust Centre"
+  },
+  {
+    "slug": "/trust-and-security/responsible-disclosure",
+    "title": "Responsible Disclosure",
+    "categoryLabel": "Company",
+    "eyebrow": "Trust Centre"
+  },
+  {
+    "slug": "/feedback",
+    "title": "Feedback",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/feedback/complaints",
+    "title": "Complaints",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/support",
+    "title": "Support",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/support/help-centre",
+    "title": "Help Centre",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/support/support-faq",
+    "title": "Support FAQ",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/support/contact",
+    "title": "Contact",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/contact/sales",
+    "title": "Sales",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/contact/media",
+    "title": "Media",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/contact/partners",
+    "title": "Partners",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/contact/locations",
+    "title": "Locations",
+    "categoryLabel": "Company",
+    "eyebrow": "Support, Contact & Feedback"
+  },
+  {
+    "slug": "/speak-up",
+    "title": "Speak Up",
+    "categoryLabel": "Company",
+    "eyebrow": "Speak Up"
+  },
+  {
+    "slug": "/speak-up/anonymous-report",
+    "title": "Anonymous Report",
+    "categoryLabel": "Company",
+    "eyebrow": "Speak Up"
+  },
+  {
+    "slug": "/speak-up/ethics",
+    "title": "Ethics",
+    "categoryLabel": "Company",
+    "eyebrow": "Speak Up"
+  },
+  {
+    "slug": "/speak-up/workplace",
+    "title": "Workplace",
+    "categoryLabel": "Company",
+    "eyebrow": "Speak Up"
+  },
+  {
+    "slug": "/speak-up/whistleblower",
+    "title": "Whistleblower",
+    "categoryLabel": "Company",
+    "eyebrow": "Speak Up"
+  },
+  {
+    "slug": "/legal",
+    "title": "Legal",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/legal/cookies",
+    "title": "Cookies",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/legal/accessibility",
+    "title": "Accessibility",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/legal/notices",
+    "title": "Notices",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/legal/disclaimer",
+    "title": "Disclaimer",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/legal/licenses",
+    "title": "Licenses",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/legal/dpa",
+    "title": "DPA",
+    "categoryLabel": "Company",
+    "eyebrow": "Legal"
+  },
+  {
+    "slug": "/customer-ecosystem/account",
+    "title": "Account",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/portal",
+    "title": "Portal",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/support-desk",
+    "title": "Support Desk",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/community",
+    "title": "Community",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/academy",
+    "title": "Academy",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/billing",
+    "title": "Billing",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/onboarding",
+    "title": "Onboarding",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/customer-ecosystem/feedback-board",
+    "title": "Feedback Board",
+    "categoryLabel": "Company",
+    "eyebrow": "Customer Ecosystem"
+  },
+  {
+    "slug": "/business-ecosystem/partner-hub",
+    "title": "Partner Hub",
+    "categoryLabel": "Company",
+    "eyebrow": "Business Ecosystem"
+  },
+  {
+    "slug": "/business-ecosystem/vendor-hub",
+    "title": "Vendor Hub",
+    "categoryLabel": "Company",
+    "eyebrow": "Business Ecosystem"
+  },
+  {
+    "slug": "/business-ecosystem/affiliate-hub",
+    "title": "Affiliate Hub",
+    "categoryLabel": "Company",
+    "eyebrow": "Business Ecosystem"
+  },
+  {
+    "slug": "/business-ecosystem/resellers",
+    "title": "Resellers",
+    "categoryLabel": "Company",
+    "eyebrow": "Business Ecosystem"
+  },
+  {
+    "slug": "/business-ecosystem/marketplace",
+    "title": "Marketplace",
+    "categoryLabel": "Company",
+    "eyebrow": "Business Ecosystem"
+  },
+  {
+    "slug": "/business-ecosystem/procurement",
+    "title": "Procurement",
+    "categoryLabel": "Company",
+    "eyebrow": "Business Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/developers",
+    "title": "Developers",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/docs",
+    "title": "Docs",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/api",
+    "title": "API",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/status",
+    "title": "Status",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/integrations",
+    "title": "Integrations",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/sandbox",
+    "title": "Sandbox",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/labs",
+    "title": "Labs",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/technology-ecosystem/changelog",
+    "title": "Changelog",
+    "categoryLabel": "Company",
+    "eyebrow": "Technology Ecosystem"
+  },
+  {
+    "slug": "/corporate-ecosystem/careers-portal",
+    "title": "Careers Portal",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate Ecosystem"
+  },
+  {
+    "slug": "/corporate-ecosystem/trust-centre",
+    "title": "Trust Centre",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate Ecosystem"
+  },
+  {
+    "slug": "/corporate-ecosystem/media-centre",
+    "title": "Media Centre",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate Ecosystem"
+  },
+  {
+    "slug": "/corporate-ecosystem/investor-centre",
+    "title": "Investor Centre",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate Ecosystem"
+  },
+  {
+    "slug": "/corporate-ecosystem/sustainability-hub",
+    "title": "Sustainability Hub",
+    "categoryLabel": "Company",
+    "eyebrow": "Corporate Ecosystem"
+  },
+  {
+    "slug": "/deals/black-friday",
+    "title": "Black Friday",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/cyber-monday",
+    "title": "Cyber Monday",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/11-11-singles-day",
+    "title": "11.11 Singles' Day",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/christmas",
+    "title": "Christmas",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/new-year",
+    "title": "New Year",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/boxing-day",
+    "title": "Boxing Day",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/year-end-clearance",
+    "title": "Year End Clearance",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/easter",
+    "title": "Easter",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/valentines-day",
+    "title": "Valentine's Day",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/summer-sale",
+    "title": "Summer Sale",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/back-to-business",
+    "title": "Back To Business",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/spring-sale",
+    "title": "Spring Sale",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/anniversary",
+    "title": "Anniversary",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/founders-day",
+    "title": "Founders' Day",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/flash-sale",
+    "title": "Flash Sale",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/lifetime-deal",
+    "title": "Lifetime Deal",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/startup-and-small-business",
+    "title": "Startup & Small Business",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/world-productivity-day",
+    "title": "World Productivity Day",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/halloween",
+    "title": "Halloween",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  },
+  {
+    "slug": "/deals/secret-deal",
+    "title": "Secret Deal",
+    "categoryLabel": "Company",
+    "eyebrow": "Offers & Campaigns"
+  }
+]
