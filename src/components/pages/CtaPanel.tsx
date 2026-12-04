@@ -5,8 +5,8 @@ import { toTitleCase } from "@/lib/text";
 import { RevealOnScroll } from "@/components/motion/RevealOnScroll";
 
 export function CtaPanel({
-  title = "Make every expense decision smarter.",
-  subtitle = "Register your organization for Super Admin review, or explore how Finzola captures, approves, pays and reports on spend.",
+  title = "Bring clarity and control to every business expense.",
+  subtitle = "Manage expenses, automate finance workflows and simplify business spending with Finzola.",
 }: {
   title?: string;
   subtitle?: string;
@@ -25,12 +25,12 @@ export function CtaPanel({
               <p className="text-lg leading-relaxed text-slate-300">{subtitle}</p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Link href="/platform" className="cta-final-primary group">
-                Explore Finzola
+              <Link href="/register-organization" className="cta-final-primary group">
+                Get Started With Finzola
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
-              <Link href="/register-organization" className="cta-final-ghost">
-                Register Organization
+              <Link href="/platform" className="cta-final-ghost">
+                Explore Platform
               </Link>
               <a href="https://finzola.com/login" target="_blank" rel="noopener noreferrer" className="cta-final-ghost">
                 Sign In

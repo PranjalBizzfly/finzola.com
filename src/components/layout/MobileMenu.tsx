@@ -123,7 +123,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
 
         <div className="pt-1 grid gap-2">
           <Link href="/register-organization" onClick={onClose} className="btn-primary text-sm !py-2">
-            Register Organization
+            Get Started
           </Link>
           <a href="https://finzola.com/login" target="_blank" rel="noopener noreferrer" className="btn-outline text-sm !py-2">
             Sign In

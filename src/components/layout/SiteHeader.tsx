@@ -150,7 +150,7 @@ export function SiteHeader() {
             href="/register-organization"
             className="hidden md:inline-flex items-center gap-1.5 2xl:gap-2 whitespace-nowrap shrink-0 rounded-full pl-3 2xl:pl-4 pr-1.5 py-1.5 text-[13px] font-bold text-[var(--on-brand)] bg-gradient-to-r from-[var(--brand)] to-[var(--brand-strong)] shadow-[0_8px_20px_-6px_color-mix(in_srgb,var(--brand)_65%,transparent)] hover:brightness-110 transition-all"
           >
-            <span>Register Organization</span>
+            <span>Get Started</span>
             <span className="h-6 w-6 rounded-full bg-white/20 grid place-items-center shrink-0">
               <ArrowRight className="h-3.5 w-3.5" />
             </span>

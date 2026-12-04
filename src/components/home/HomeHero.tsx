@@ -31,19 +31,18 @@ export function HomeHero() {
             Expense Management For Multi-Company Groups
           </p>
           <h1 className="display-1 hero-h1">
-            Take Control Of <span className="hero-underline">Every Expense.</span>
+            Complete Expense Management. <span className="hero-underline">Total Control.</span>
           </h1>
           <p className="hero-sub text-lg md:text-[1.2rem] leading-[1.65] text-[var(--ink-mute)] max-w-[34rem] mx-auto lg:mx-0">
-            Capture invoices, route approvals, pay vendors and report on spend across every company
-            you run, with India GST and TDS and UAE VAT built in.
+            Automate invoice processing, simplify approvals and see spend across every company you run, with India GST and TDS and UAE VAT built in.
           </p>
           <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
             <Link href="/register-organization" className="btn-primary">
-              Register Organization
+              Get Started
               <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/about-us/how-it-works" className="btn-outline">
-              Explore Finzola
+            <Link href="/platform" className="btn-outline">
+              Explore Platform
             </Link>
           </div>
           <ul className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-2 text-sm font-semibold text-[var(--ink-soft)]">

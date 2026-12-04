@@ -17,6 +17,8 @@ import {
 import { HomeHero } from "@/components/home/HomeHero";
 import { HubExplorer } from "@/components/home/HubExplorer";
 import { DashboardShowcase } from "@/components/home/DashboardShowcase";
+import { InvoicePipeline } from "@/components/home/InvoicePipeline";
+import { AudienceSolutions } from "@/components/home/AudienceSolutions";
 import { Marquee } from "@/components/sections/Marquee";
 import { SectionHead } from "@/components/sections/SectionHead";
 import { StackedSteps } from "@/components/sections/StackedSteps";
@@ -270,6 +272,18 @@ Authorization: Bearer fz_live_••••
         </RevealOnScroll>
       </section>
 
+      {/* AI invoice processing */}
+      <section className="ip-band sec-band">
+        <div className="container-x space-y-12">
+          <SectionHead
+            label="AI Invoice Processing"
+            title="From Upload To Paid, Without Retyping A Thing."
+            lead="Watch one invoice move through Finzola. Click any step to look closer."
+          />
+          <InvoicePipeline />
+        </div>
+      </section>
+
       {/* 5. Four-Step Workflow Band */}
       <section className="sec-band">
         <div className="container-x grid gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
@@ -350,28 +364,14 @@ Authorization: Bearer fz_live_••••
         <SectionHead
           index="05"
           label="Solutions"
-          title="Built For The Way Your Group Runs"
+          title="Built For Everyone Who Touches Spend"
           action={
             <Link href="/use-cases" className="btn-outline text-sm">
               All Use Cases →
             </Link>
           }
         />
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-5">
-          {[
-            ["/use-cases/multi-company-holding-groups", "Multi-Company Holding Groups", "One login and one set of rules across every company."],
-            ["/use-cases/india-uae-operations", "India And UAE Operations", "GST, TDS, VAT and TRN handled per company."],
-            ["/use-cases/retail-and-multi-branch-petty-cash", "Multi-Branch Petty Cash", "Monthly limits per branch with reviewed top-ups."],
-            ["/use-cases/professional-services-and-agencies-194j", "Agencies And Services", "194J deductions worked out before payment."],
-            ["/use-cases/family-offices-and-multi-entity-groups", "Family Offices", "Separate entities, one clear view of spend."],
-          ].map(([href, title, text]) => (
-            <Link key={href} href={href} className="bento group flex flex-col gap-3">
-              <h3 className="text-lg font-extrabold text-[var(--ink)]">{title}</h3>
-              <p className="text-sm text-[var(--ink-mute)] leading-relaxed">{text}</p>
-              <span className="mt-auto text-xs font-bold text-[var(--brand)]">Learn More →</span>
-            </Link>
-          ))}
-        </div>
+        <AudienceSolutions />
         <div className="space-y-4">
           <p className="kicker">Common Use Cases</p>
           <IndexList

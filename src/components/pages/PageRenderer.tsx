@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight, Check, FileText } from "lucide-react";
 import { IndexList } from "../sections/IndexList";
+import { CalculatorExplorer } from "./CalculatorExplorer";
 import { SectionHead } from "../sections/SectionHead";
 import { PageRecord } from "@/types/page";
 import { CATEGORY_MAP } from "@/data/categories";
@@ -300,7 +301,11 @@ export function PageRenderer({
                       All Pages In {categoryMeta.shortName} ({childPages.length})
                     </h2>
                   </div>
-                  <IndexList items={childPages.map((cp) => ({ href: cp.slug, title: cp.title, note: cp.lead }))} />
+                  {page.slug === "/calculators" ? (
+                    <CalculatorExplorer items={childPages.map((cp) => ({ slug: cp.slug, title: cp.title, lead: cp.lead }))} />
+                  ) : (
+                    <IndexList items={childPages.map((cp) => ({ href: cp.slug, title: cp.title, note: cp.lead }))} />
+                  )}
                 </section>
               </RevealOnScroll>
             )}
