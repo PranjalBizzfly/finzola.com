@@ -6,6 +6,7 @@ import { DEFAULT_COUNTRY, findCountry } from "@/lib/countries";
 import { COMPANY_COUNTS, CONTACT_RULES, TOPICS } from "@/lib/validation";
 import { Field, inputClass, useFormFields } from "./Field";
 import { PhoneField } from "./PhoneField";
+import { salesforgeTracking } from "@/lib/salesforge/tracking";
 
 export function ContactInquiryForm({ defaultTopic = TOPICS[0] }: { defaultTopic?: string }) {
   const form = useFormFields(CONTACT_RULES, {
@@ -30,7 +31,7 @@ export function ContactInquiryForm({ defaultTopic = TOPICS[0] }: { defaultTopic?
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form.values),
+        body: JSON.stringify({ ...form.values, tracking: salesforgeTracking() }),
       });
       const result = await response.json();
       if (result.ok) setPrepared(true);

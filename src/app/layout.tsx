@@ -4,10 +4,12 @@ import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { Depth3D } from "@/components/motion/Depth3D";
+import { HeadingMotion } from "@/components/motion/HeadingMotion";
 import { ScrollToggle } from "@/components/layout/ScrollToggle";
 import { CommandSearch } from "@/components/layout/CommandSearch";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { RouteScrollReset } from "@/components/layout/RouteScrollReset";
+import { SalesforgeUtm } from "@/components/layout/SalesforgeUtm";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -68,12 +70,14 @@ export default function RootLayout({
       <body className="min-h-screen flex flex-col bg-[var(--bg)] text-[var(--ink)]">
         <ThemeProvider>
           <RouteScrollReset />
+          <SalesforgeUtm />
           <SiteHeader />
           <CommandSearch />
           <div className="flex-1">{children}</div>
           <SiteFooter />
           <ScrollToggle />
           <Depth3D />
+          <HeadingMotion />
         </ThemeProvider>
       </body>
     </html>

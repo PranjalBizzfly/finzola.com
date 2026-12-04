@@ -6,6 +6,7 @@ import { DEFAULT_COUNTRY } from "@/lib/countries";
 import { ADMIN_RULES, COUNTRY_CURRENCY, ORG_RULES, PASSWORD_RULES } from "@/lib/validation";
 import { Field, inputClass, useFormFields } from "./Field";
 import { PhoneField } from "./PhoneField";
+import { salesforgeTracking } from "@/lib/salesforge/tracking";
 
 const RULES = { ...ORG_RULES, ...ADMIN_RULES, ...PASSWORD_RULES };
 const iconClass = "h-4 w-4 text-[var(--ink-mute)] absolute left-3.5 top-[1.3rem] -translate-y-1/2 pointer-events-none";
@@ -43,7 +44,7 @@ export function OnboardingForm() {
       const response = await fetch("/api/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(lead),
+        body: JSON.stringify({ ...lead, tracking: salesforgeTracking() }),
       });
       const result = await response.json();
       if (result.ok) setValidatedReady(true);
