@@ -308,6 +308,22 @@ export function SiteFooter() {
               </a>
             </div>
 
+            <div className="space-y-3">
+              <SectionHeader title="Install The App" />
+              <Link
+                href="/trust-and-security/installable-pwa-app"
+                className="group flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.025] p-3 hover:border-sky-400 transition-colors"
+              >
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-[var(--brand)]/15 text-sky-400">
+                  <ArrowUpRight className="h-4 w-4 rotate-90" />
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-xs font-bold text-white group-hover:text-sky-400">Installable Web App</span>
+                  <span className="block text-[11px] text-slate-400">Add Finzola to your phone or desktop from the browser</span>
+                </span>
+              </Link>
+            </div>
+
             <FooterColumn block={rightUseCases} />
             <FooterColumn block={rightFaq} />
           </div>

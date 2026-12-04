@@ -32,7 +32,7 @@ export function HubExplorer({ hubs }: { hubs: HubItem[] }) {
               onClick={() => setActive(g)}
               className={`hx-tab ${on ? "is-on" : ""}`}
             >
-              <span className="font-mono text-xs opacity-60">{String(i + 1).padStart(2, "0")}</span>
+              <span className="font-mono text-xs">{String(i + 1).padStart(2, "0")}</span>
               <span className="flex-1 text-left font-semibold whitespace-nowrap">{g}</span>
               <span className="hx-count">{count}</span>
             </button>

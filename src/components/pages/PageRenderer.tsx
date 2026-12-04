@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, FileText } from "lucide-react";
+import { ArrowRight, Check, FileText } from "lucide-react";
 import { IndexList } from "../sections/IndexList";
 import { SectionHead } from "../sections/SectionHead";
 import { PageRecord } from "@/types/page";
@@ -16,7 +16,6 @@ import { CalculatorWorkspace } from "../calculators/CalculatorWorkspace";
 import { ContactInquiryForm } from "../forms/ContactInquiryForm";
 import { JsonLd } from "../seo/JsonLd";
 import { RevealOnScroll } from "../motion/RevealOnScroll";
-import { HeroOrbitScene } from "../motion/HeroOrbitScene";
 
 export function PageRenderer({
   page,
@@ -41,6 +40,12 @@ export function PageRenderer({
     ...parents.map((p) => ({ label: p.title, href: p.slug })),
     { label: page.title },
   ];
+
+  // Three short highlights for the hero, taken from the page's own section headings.
+  const highlights = page.sections
+    .map((s) => s.heading)
+    .filter((h) => h.length <= 34)
+    .slice(0, 3);
 
   const tocItems = [
     ...page.sections.map((s) => ({ id: s.id, label: s.heading })),
@@ -83,48 +88,50 @@ export function PageRenderer({
       <JsonLd data={jsonLd} />
 
       {/* Hero Band */}
-      <section className="hero-ref relative overflow-hidden">
-        <HeroOrbitScene compact />
+      <section className="hero-ref inner-hero relative overflow-hidden">
         <div className="container-x relative py-10 md:py-14 space-y-6">
           <Breadcrumbs items={breadcrumbs} />
 
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] items-center">
-            <div className="space-y-5">
-              <p className="kicker">
+            <div className="inner-hero-copy space-y-6">
+              <p className="inner-hero-kicker">
                 <span className="live-dot" aria-hidden="true" />
                 {page.eyebrow}
               </p>
-              <h1 className="display-2 !text-[clamp(2.3rem,5.2vw,4.4rem)] !leading-[1]">{page.h1}</h1>
+              <h1 className="display-2 !text-[clamp(2.3rem,5.2vw,4.2rem)] !leading-[1.02]">{page.h1}</h1>
               <p className="text-lg md:text-xl leading-relaxed text-[var(--ink-mute)] max-w-2xl">{page.lead}</p>
 
-              <div className="flex flex-wrap gap-3 pt-1">
-                <Link href="/register-organization" className="btn-primary text-sm">
-                  Register Organization
+              <div className="flex flex-wrap gap-3">
+                <Link href={isCalc ? "#calculator" : "/register-organization"} className="btn-primary text-sm">
+                  {isCalc ? "Start Calculating" : "Register Organization"}
                   <ArrowRight className="h-4 w-4" />
                 </Link>
-                <a
-                  href="https://finzola.com/login"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-outline text-sm"
-                >
-                  Sign In
-                </a>
-                {!isCalc && (
-                  <Link href="/calculators" className="btn-outline text-sm">
-                    Open Calculators
-                  </Link>
+                {page.sections[0] && (
+                  <a href={`#${page.sections[0].id}`} className="btn-outline text-sm">
+                    See What&apos;s Inside
+                  </a>
                 )}
               </div>
 
+              {highlights.length > 0 && (
+                <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-[var(--ink-soft)]">
+                  {highlights.map((h) => (
+                    <li key={h} className="flex items-center gap-2">
+                      <Check className="h-4 w-4 shrink-0 text-[var(--brand)]" aria-hidden="true" />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
+              )}
+
               {page.keyFacts.length > 0 && (
-                <dl className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-4 border-t border-[var(--line)] pt-5 mt-2">
-                  {page.keyFacts.map((fact) => (
-                    <div key={fact.label} className="border-l-2 border-[var(--brand)] pl-3">
-                      <dt className="text-xs font-semibold text-[var(--ink-mute)]">{fact.label}</dt>
-                      <dd className="font-[family-name:var(--font-display)] font-extrabold text-base md:text-lg tracking-tight text-[var(--ink)]">
+                <dl className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1">
+                  {page.keyFacts.slice(0, 3).map((fact) => (
+                    <div key={fact.label} className="inner-hero-fact">
+                      <dd className="font-[family-name:var(--font-display)] font-extrabold text-base md:text-lg tracking-tight leading-tight text-[var(--ink)]">
                         {fact.value}
                       </dd>
+                      <dt className="mt-0.5 text-[11px] font-semibold text-[var(--ink-mute)]">{fact.label}</dt>
                     </div>
                   ))}
                 </dl>
@@ -138,7 +145,7 @@ export function PageRenderer({
 
       {/* Interactive Calculator Area when layoutVariant === "calculator" */}
       {isCalc && (
-        <section className="container-x pt-12">
+        <section id="calculator" className="container-x pt-12 scroll-mt-24">
           <RevealOnScroll>
             <CalculatorWorkspace calculatorId={page.calculatorId} />
           </RevealOnScroll>

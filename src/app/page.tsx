@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
+  Building2,
+  Mail,
   Calculator,
   Calendar,
   CheckCircle2,
@@ -14,6 +16,7 @@ import {
 } from "lucide-react";
 import { HomeHero } from "@/components/home/HomeHero";
 import { HubExplorer } from "@/components/home/HubExplorer";
+import { DashboardShowcase } from "@/components/home/DashboardShowcase";
 import { Marquee } from "@/components/sections/Marquee";
 import { SectionHead } from "@/components/sections/SectionHead";
 import { StackedSteps } from "@/components/sections/StackedSteps";
@@ -129,6 +132,16 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Dashboard showcase */}
+      <section className="container-x sec space-y-12">
+        <SectionHead
+          label="Dashboard"
+          title="See Every Company's Spend At A Glance."
+          lead="Spend against budget, where the money goes, and the tax on every bill, in one view."
+        />
+        <DashboardShowcase />
+      </section>
+
       {/* 3. Interactive Tabbed Capability Showcase */}
       <section className="container-x sec space-y-10">
         <RevealOnScroll className="space-y-10">
@@ -199,39 +212,56 @@ export default function HomePage() {
           </Link>
 
           <Link href="/notifications" className="bento gap-3">
+            <span className="feat-icon"><Mail className="h-5 w-5" /></span>
             <h3 className="text-xl font-bold tracking-tight text-[var(--ink)]">
               One Email, Not Twenty
             </h3>
             <p className="text-sm text-[var(--ink-mute)] leading-relaxed">
-              Combine updates into one table email per person, per company (instant or 10-minute
-              batches) with Open links landing in the exact role.
+              Updates are bundled into one email per person, per company, sent at once or every 10
+              minutes. Each link opens in the right company and role.
             </p>
+            <div className="feat-vis" aria-hidden="true">
+              <p className="text-[11px] font-semibold">Finzola India · 3 updates</p>
+              {[["Approved", "Northline Logistics"], ["Paid", "Metro Office Rent"], ["Rejected", "Advisory Studio"]].map(([s, v]) => (
+                <div key={v} className="flex justify-between gap-2 border-t border-[var(--line)] pt-1.5 text-[11px]"><span className="text-[var(--ink-mute)]">{v}</span><span className="font-semibold">{s}</span></div>
+              ))}
+            </div>
             <span className="mt-auto pt-2 text-sm font-semibold text-[var(--ink)]">
               Notifications →
             </span>
           </Link>
 
           <Link href="/platform/super-admin-console" className="bento gap-3">
+            <span className="feat-icon"><Building2 className="h-5 w-5" /></span>
             <h3 className="text-xl font-bold tracking-tight text-[var(--ink)]">
               Super Admin Console
             </h3>
             <p className="text-sm text-[var(--ink-mute)] leading-relaxed">
-              Approve company onboarding, review cross-company approvals and top-ups, set global
-              defaults, edit HTML email templates, and configure SMTP &amp; storage.
+              Approve new companies, review top-ups across companies, set defaults, edit email
+              templates and set up email and storage.
             </p>
+            <div className="feat-vis flex items-end justify-between gap-3" aria-hidden="true">
+              {[["Companies", "6"], ["Pending", "2"], ["Top-Ups", "1"]].map(([k, v]) => (
+                <div key={k}><p className="text-xl font-bold tabular-nums">{v}</p><p className="text-[11px] text-[var(--ink-mute)]">{k}</p></div>
+              ))}
+            </div>
             <span className="mt-auto pt-2 text-sm font-semibold text-[var(--ink)]">
               Super Admin Console →
             </span>
           </Link>
 
           <Link href="/integrations" className="bento gap-3">
+            <span className="feat-icon"><KeyRound className="h-5 w-5" /></span>
             <h3 className="text-xl font-bold tracking-tight text-[var(--ink)]">
               Data API And Webhooks
             </h3>
             <p className="text-sm text-[var(--ink-mute)] leading-relaxed">
-              Issue hashed Bearer API keys scoped across 7 data types and selected companies, and
-              ingest external bills via per-company webhooks.
+              API keys are hashed and limited to chosen data types and companies. Webhooks bring
+              bills in from other systems.
             </p>
+            <pre className="feat-vis !bg-[var(--night)] !text-slate-200 font-mono text-[11px] leading-relaxed overflow-hidden" aria-hidden="true">{`GET /api/v1/expenses
+Authorization: Bearer fz_live_••••
+→ 200  { "count": 128 }`}</pre>
             <span className="mt-auto pt-2 text-sm font-semibold text-[var(--ink)]">
               Integrations →
             </span>

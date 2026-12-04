@@ -132,7 +132,7 @@ export function DirectoryClient({ groups }: { groups: DirectoryGroup[] }) {
                 }`}
               >
                 <span>{g.name}</span>
-                <span className="opacity-70 text-[11px]">{g.pages.length}</span>
+                <span className="text-[11px]">{g.pages.length}</span>
               </button>
             );
           })}

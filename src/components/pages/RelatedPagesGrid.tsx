@@ -1,45 +1,42 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { PageRecord } from "@/types/page";
+import { SectionHead } from "@/components/sections/SectionHead";
 
+// Related pages as a horizontal row of cards that snaps as you scroll.
 export function RelatedPagesGrid({ pages }: { pages: PageRecord[] }) {
   if (!pages || pages.length === 0) return null;
 
   return (
-    <section className="space-y-5">
-      <div className="flex items-center justify-between gap-4">
-        <h2 className="text-2xl font-extrabold tracking-tight text-[var(--ink)] font-[family-name:var(--font-display)]">
-          Related Pages
-        </h2>
-        <Link href="/site-map" className="text-sm font-bold text-[var(--brand)] hover:underline">
-          Browse All Pages →
-        </Link>
-      </div>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-stagger="true">
-        {pages.map((p) => (
-          <Link
-            key={p.slug}
-            href={p.slug}
-            className="group card-lift rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-5 flex flex-col justify-between gap-3"
-          >
-            <div className="space-y-2">
-              <span className="chip-sm">{p.categoryLabel}</span>
-              <h3 className="font-bold text-[var(--ink)] group-hover:text-[var(--brand)] transition-colors">
-                {p.title}
-              </h3>
-              <p className="text-xs leading-relaxed text-[var(--ink-mute)] line-clamp-2">
-                {p.lead}
-              </p>
-            </div>
-            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--brand)]">
-              Read Specification
-              <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
-            </span>
+    <section className="space-y-8 border-t border-[var(--line)] pt-12">
+      <SectionHead
+        label="Keep Reading"
+        title="Related Pages"
+        action={
+          <Link href="/site-map" className="btn-outline text-sm">
+            Browse All Pages →
           </Link>
+        }
+      />
+      <ul className="rel-row">
+        {pages.map((p, i) => (
+          <li key={p.slug}>
+            <Link href={p.slug} className="rel-card group">
+              <div className="flex items-center justify-between gap-3">
+                <span className="font-mono text-xs text-[var(--ink-mute)]">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-xs font-semibold text-[var(--ink-mute)]">{p.categoryLabel}</span>
+              </div>
+              <h3 className="mt-8 text-xl font-bold tracking-tight text-[var(--ink)]">{p.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--ink-mute)] line-clamp-3">{p.lead}</p>
+              <span className="mt-auto pt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--ink)] group-hover:text-[var(--brand)]">
+                Read Page
+                <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </span>
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 }
-
